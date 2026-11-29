@@ -37,7 +37,8 @@ def add_teammate_delta(df, group_cols, value_col, new_col):
     """
     Adds a column with the difference between each driver's value_col and their teammate's for each group.
     Computes, for each row, the difference between the driver's value and the mean of their teammates'
-    values within the same group (group_cols). Leaves NaN when there is no teammate data.
+    values within the same group (group_cols). Keeps any stored delta where the data
+    needed to recalculate it is missing.
     """
     # Create a canonical numeric series for the value to use
     vals = pd.to_numeric(df[value_col], errors='coerce') if value_col in df.columns else pd.Series([np.nan]*len(df), index=df.index)
@@ -55,6 +56,8 @@ def add_teammate_delta(df, group_cols, value_col, new_col):
     # teammate delta = my_val - other_mean
     teammate_delta = pd.Series(index=df.index, dtype='float')
     teammate_delta.loc[valid_mask] = my_val.loc[valid_mask] - other_mean.loc[valid_mask]
+    if new_col in df.columns:
+        teammate_delta = teammate_delta.fillna(df[new_col])
 
     df[new_col] = teammate_delta
     return df
@@ -64,7 +67,7 @@ def add_teammate_delta(df, group_cols, value_col, new_col):
 if os.path.exists(csv_path):
     processed_df = pd.read_csv(csv_path, sep='\t')
     # Mark any (Year, Round) already present in the CSV as processed.
-    # We do NOT require qualifying times to be non-null — if the row exists we've already
+    # We do NOT require qualifying times to be non-null - if the row exists we've already
     # attempted that session and don't want to hit the API again. Sessions where times
     # ended up null (e.g. due to a schema migration) will stay null until explicitly re-run.
     if not processed_df.empty:
@@ -356,7 +359,7 @@ column_mapping = {
 for old_col, new_col in column_mapping.items():
     if old_col in qualifying.columns:
         if new_col in qualifying.columns:
-            # lowercase version already present — drop the mixed-case duplicate
+            # lowercase version already present - drop the mixed-case duplicate
             qualifying = qualifying.drop(columns=[old_col])
         else:
             qualifying = qualifying.rename(columns={old_col: new_col})
@@ -383,6 +386,7 @@ qualifying_with_driverId = pd.merge(
 # print(qualifying_with_driverId.columns.to_list())
 # qualifying_with_driverId['driverId'] = qualifying_with_driverId['driverId'].replace({'jos-verstappen': 'max-verstappen'})
 
+qualifying_with_driverId['constructorId'] = qualifying_with_driverId['constructorId'].astype('string')
 qualifying_with_driverId = pd.merge(
     qualifying_with_driverId,
     constructors[['id', 'name']],
@@ -408,20 +412,11 @@ else:
 
 qualifying_with_driverId.rename(columns={'Q1_sec': 'q1_sec', 'Q2_sec': 'q2_sec', 'Q3_sec': 'q3_sec'}, inplace=True)
 # Create a column for each driver's best qualifying time (lowest non-null Q1/Q2/Q3)
-qualifying_with_driverId['best_qual_time'] = qualifying_with_driverId[['q1_sec', 'q2_sec', 'q3_sec']].min(axis=1)
-
-# Create a stable grouping key for teammates. Prefer `constructorId` (stable),
-# fall back to `constructorName` when `constructorId` is missing.
-qualifying_with_driverId['constructor_group'] = qualifying_with_driverId['constructorId'].fillna(qualifying_with_driverId.get('constructorName'))
-
-# initial teammate delta attempt (may be incomplete if constructorId/name missing)
-qualifying_with_driverId = add_teammate_delta(
-    qualifying_with_driverId,
-    ['Year', 'Round', 'constructor_group'],
-    'best_qual_time',
-    'teammate_qual_delta'
-)
-
+best_qual_time = qualifying_with_driverId[['q1_sec', 'q2_sec', 'q3_sec']].min(axis=1)
+if 'best_qual_time' in qualifying_with_driverId.columns:
+    # Older exports can have a best time even where all three split times are missing.
+    best_qual_time = best_qual_time.fillna(qualifying_with_driverId['best_qual_time'])
+qualifying_with_driverId['best_qual_time'] = best_qual_time
 
 # qualifying_with_driverId.rename(columns={'driverId_drivers': 'driverId'}, inplace=True)
 
@@ -457,7 +452,9 @@ if 'constructorId' in qualifying_with_driverId.columns:
                 return row['constructorId']
             return rr_key.get(key, row['constructorId'])
 
-        qualifying_with_driverId.loc[missing_ctor_mask, 'constructorId'] = qualifying_with_driverId.loc[missing_ctor_mask].apply(_infer_constructor, axis=1)
+        inferred_constructors = qualifying_with_driverId.loc[missing_ctor_mask].apply(_infer_constructor, axis=1)
+        # An all-missing lookup can be inferred as float by pandas, even for string IDs.
+        qualifying_with_driverId.loc[missing_ctor_mask, 'constructorId'] = inferred_constructors.astype('string')
 
 # Fill constructorName from constructors mapping when missing
 ctor_map = constructors.set_index('id')['name'].to_dict()
@@ -466,7 +463,7 @@ if 'constructorName' in qualifying_with_driverId.columns:
 else:
     qualifying_with_driverId['constructorName'] = qualifying_with_driverId['constructorId'].map(ctor_map)
 
-# Recompute a stable constructor_group and re-run teammate-delta to catch rows previously missed
+# Group teammates by constructor ID, falling back to the constructor name.
 qualifying_with_driverId['constructor_group'] = qualifying_with_driverId['constructorId'].fillna(qualifying_with_driverId.get('constructorName'))
 qualifying_with_driverId = add_teammate_delta(
     qualifying_with_driverId,
