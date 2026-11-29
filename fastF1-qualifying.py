@@ -6,6 +6,7 @@ from os import path
 import os
 from datetime import date, timedelta
 import datetime
+from tempfile import NamedTemporaryFile
 import numpy as np
 
 DATA_DIR = 'data_files/'
@@ -267,111 +268,80 @@ for i in range(2018, current_year + 1):
                 print(f"Skipping round {round_number} for {i}: {e}")
             continue
 
-# Combine all new qualifying results into a single DataFrame
+qualifying = processed_df
 if qualifying_results_list:
-    new_results_df = pd.concat(qualifying_results_list, ignore_index=True)
-    for col in ['Q1', 'Q2', 'Q3']:
-        if col in new_results_df.columns:
-            new_results_df[f'{col}_sec'] = pd.to_timedelta(new_results_df[col]).dt.total_seconds()
-    # Combine with existing data and drop duplicates.
-    # Prefer rows with non-null qualifying times and driverId when deduplicating
-    if not processed_df.empty:
-        combined_df = pd.concat([processed_df, new_results_df], ignore_index=True)
-        # Group by the natural key and pick the first non-null value for each column when available.
-        group_keys = ['Year', 'Round', 'DriverNumber']
-
-        def _pick_first_non_null(g):
-            # For each column in the group, prefer the first non-null value, otherwise fall back to the last value
-            out = {}
-            for c in g.columns:
-                s = g[c]
-                non_null = s.dropna()
-                if not non_null.empty:
-                    out[c] = non_null.iloc[0]
-                else:
-                    out[c] = s.iloc[-1]
-            return pd.Series(out)
-
-        # Use include_groups=False to avoid future pandas behavior where grouping columns
-        # are excluded from the operation by default. This silences FutureWarning.
-        combined_df = combined_df.groupby(group_keys, as_index=False).apply(_pick_first_non_null, include_groups=False)
-        # groupby+apply produces a hierarchical index; reset it to a clean numeric index
-        combined_df = combined_df.reset_index(drop=True)
-    else:
-        combined_df = new_results_df
-
-    combined_df['Year'] = combined_df['Year'].astype(int)
-    combined_df['Round'] = combined_df['Round'].astype(int)
-    races['Year'] = races['Year'].astype(int)
-    races['Round'] = races['Round'].astype(int)
-
-
-    # Save the combined DataFrame to a CSV file
-    # Merge raceId into your qualifying results DataFrame so new rows get raceId filled
-    # Use a renamed column on the right to avoid duplicate-column suffix conflicts
-    races_sub = races[['Year', 'Round', 'raceId']].rename(columns={'raceId': 'raceId_from_races'})
-    results_with_raceId = combined_df.merge(
-        races_sub,
-        on=['Year', 'Round'],
-        how='left'
-    )
-    # If a raceId column already exists, prefer the existing one and fill any missing values
-    if 'raceId' in results_with_raceId.columns and 'raceId_from_races' in results_with_raceId.columns:
-        results_with_raceId['raceId'] = results_with_raceId['raceId'].fillna(results_with_raceId['raceId_from_races'])
-        results_with_raceId.drop(columns=['raceId_from_races'], inplace=True)
-    elif 'raceId_from_races' in results_with_raceId.columns:
-        results_with_raceId.rename(columns={'raceId_from_races': 'raceId'}, inplace=True)
-
-    # Ensure we save the enriched DataFrame (with raceId) rather than the raw combined_df
-    combined_df = results_with_raceId
-
-    # Save the combined DataFrame to a CSV file
-    combined_df.to_csv(csv_path, sep='\t', index=False)
-    
-    if rate_limit_hit:
-        print(f"\n[WARNING] Rate limit reached - saved {len(qualifying_results_list)} sessions successfully.")
-        print(f"   CSV updated with partial results. Re-run script in ~1 hour to continue.")
-    else:
-        print(f"[SUCCESS] Successfully processed and saved {len(qualifying_results_list)} qualifying sessions.")
-else:
-    print("No new qualifying results were found.")
-
-# Only proceed with post-processing if the CSV file exists and has data
-if not path.exists(csv_path):
-    print("CSV file does not exist yet. No data to process.")
-    exit(0)
-
-qualifying = pd.read_csv(path.join(DATA_DIR, 'all_qualifying_races.csv'), sep='\t')
+    new_results = pd.concat(qualifying_results_list, ignore_index=True)
+    for segment in ('Q1', 'Q2', 'Q3'):
+        if segment in new_results:
+            new_results[f'{segment}_sec'] = pd.to_timedelta(new_results[segment]).dt.total_seconds()
+    qualifying = pd.concat([processed_df, new_results], ignore_index=True)
 
 if qualifying.empty:
-    print("CSV file is empty. No data to process.")
+    print("No qualifying data to process.")
     exit(0)
 
-# Rename FastF1 column names to match expected format for merging
-# FastF1 uses DriverId, TeamId (capitalized) while our data uses driverId, constructorId
-# Only rename a capitalized key if the lowercase version doesn't already exist,
-# to avoid creating duplicate column names which break pd.merge(on='driverId').
+# Keep existing values and fill blanks from FastF1 before dropping source columns.
+id_columns = ['driverId', 'constructorId']
 column_mapping = {
     'DriverId': 'driverId',
     'TeamId': 'constructorId',
-    'TeamName': 'constructorName'
+    'TeamName': 'constructorName',
+    'Q1_sec': 'q1_sec',
+    'Q2_sec': 'q2_sec',
+    'Q3_sec': 'q3_sec',
 }
-for old_col, new_col in column_mapping.items():
-    if old_col in qualifying.columns:
-        if new_col in qualifying.columns:
-            # lowercase version already present - drop the mixed-case duplicate
-            qualifying = qualifying.drop(columns=[old_col])
+for column in ['DriverId', 'TeamId', *id_columns]:
+    if column in qualifying:
+        qualifying[column] = qualifying[column].astype('string').str.strip().replace('', pd.NA)
+for source, target in column_mapping.items():
+    if source in qualifying:
+        if target in qualifying:
+            qualifying[target] = qualifying[target].fillna(qualifying[source])
+            qualifying = qualifying.drop(columns=source)
         else:
-            qualifying = qualifying.rename(columns={old_col: new_col})
-
-# Skip post-processing if required columns don't exist after renaming
-if 'driverId' not in qualifying.columns:
-    print("CSV file missing required columns. Skipping post-processing.")
-    exit(0)
-
+            qualifying = qualifying.rename(columns={source: target})
+for column in id_columns:
+    if column not in qualifying:
+        qualifying[column] = pd.Series(pd.NA, index=qualifying.index, dtype='string')
 qualifying['driverId'] = qualifying['driverId'].replace({'jos-verstappen': 'max-verstappen'})
 
-##### why is this merged on abbreviation rather than driverID?
+qualifying['DriverNumber'] = qualifying['DriverNumber'].astype('string')
+if qualifying_results_list and not processed_df.empty:
+    qualifying = qualifying.groupby(['Year', 'Round', 'DriverNumber'], as_index=False, dropna=False).first()
+
+races_sub = races[['Year', 'Round', 'raceId']].rename(columns={'raceId': 'raceId_ref'})
+qualifying = qualifying.merge(races_sub, on=['Year', 'Round'], how='left', validate='many_to_one')
+race_ids = qualifying.pop('raceId_ref')
+qualifying['raceId'] = qualifying['raceId'].fillna(race_ids) if 'raceId' in qualifying else race_ids
+
+missing_ids = qualifying[id_columns].isna().any(axis=1)
+if missing_ids.any():
+    qualifying_reference = pd.read_json(path.join(DATA_DIR, 'f1db-races-qualifying-results.json'))
+    # Race results also cover drivers absent from the qualifying classification.
+    for results in (qualifying_reference, race_results):
+        reference = results.rename(columns={'driverNumber': 'DriverNumber'}).astype({'DriverNumber': 'string'})
+        for key in (['raceId', 'driverId'], ['raceId', 'DriverNumber']):
+            columns = list(dict.fromkeys([*key, *id_columns]))
+            lookup = reference[columns].dropna().drop_duplicates()
+            lookup = lookup.loc[~lookup.duplicated(key, keep=False)].set_index(key)
+            candidates = qualifying.loc[missing_ids, columns].join(lookup, on=key, rsuffix='_ref')
+            # A known driver ID must agree with a car-number match.
+            if 'driverId_ref' in candidates:
+                candidates = candidates.loc[
+                    candidates['driverId'].isna() | candidates['driverId'].eq(candidates['driverId_ref'])
+                ]
+            for column in id_columns:
+                if column not in key:
+                    qualifying[column] = qualifying[column].fillna(candidates[f'{column}_ref'].astype('string'))
+            missing_ids = qualifying[id_columns].isna().any(axis=1)
+
+if missing_ids.any():
+    unresolved = qualifying.loc[missing_ids, ['Year', 'Round', 'DriverNumber', *id_columns]]
+    raise ValueError(
+        f"Missing driver or constructor IDs for {len(unresolved)} qualifying rows. "
+        "The qualifying export was left untouched.\n"
+        f"{unresolved.head(20).to_string(index=False)}"
+    )
 
 qualifying_with_driverId = pd.merge(
     qualifying,
@@ -386,7 +356,6 @@ qualifying_with_driverId = pd.merge(
 # print(qualifying_with_driverId.columns.to_list())
 # qualifying_with_driverId['driverId'] = qualifying_with_driverId['driverId'].replace({'jos-verstappen': 'max-verstappen'})
 
-qualifying_with_driverId['constructorId'] = qualifying_with_driverId['constructorId'].astype('string')
 qualifying_with_driverId = pd.merge(
     qualifying_with_driverId,
     constructors[['id', 'name']],
@@ -401,60 +370,15 @@ _, idx = np.unique(qualifying_with_driverId.columns, return_index=True)
 qualifying_with_driverId = qualifying_with_driverId.iloc[:, idx]
 
 
-# Example: Use Q3_sec if available, else Q2_sec or Q1_sec
-if 'Q3_sec' in qualifying_with_driverId.columns and not qualifying_with_driverId['Q3_sec'].isnull().all():
-    qual_col = 'Q3_sec'
-elif 'Q2_sec' in qualifying_with_driverId.columns and not qualifying_with_driverId['Q2_sec'].isnull().all():
-    qual_col = 'Q2_sec'
-else:
-    qual_col = 'Q1_sec'
-
-
-qualifying_with_driverId.rename(columns={'Q1_sec': 'q1_sec', 'Q2_sec': 'q2_sec', 'Q3_sec': 'q3_sec'}, inplace=True)
-# Create a column for each driver's best qualifying time (lowest non-null Q1/Q2/Q3)
-best_qual_time = qualifying_with_driverId[['q1_sec', 'q2_sec', 'q3_sec']].min(axis=1)
-if 'best_qual_time' in qualifying_with_driverId.columns:
+# Compute best times from whichever qualifying segments are available.
+split_columns = ['q1_sec', 'q2_sec', 'q3_sec']
+split_times = qualifying_with_driverId.reindex(columns=split_columns).apply(pd.to_numeric, errors='coerce')
+qualifying_with_driverId[split_columns] = split_times
+best_qual_time = split_times.min(axis=1)
+if 'best_qual_time' in qualifying_with_driverId:
     # Older exports can have a best time even where all three split times are missing.
     best_qual_time = best_qual_time.fillna(qualifying_with_driverId['best_qual_time'])
 qualifying_with_driverId['best_qual_time'] = best_qual_time
-
-# qualifying_with_driverId.rename(columns={'driverId_drivers': 'driverId'}, inplace=True)
-
-# Merge raceId into the already-enriched qualifying_with_driverId (avoid duplicate-column merge errors)
-# Rename the right-hand raceId column so we can safely fill missing values without creating conflicting suffixes
-races_sub = races[['Year', 'Round', 'raceId']].rename(columns={'raceId': 'raceId_from_races'})
-qualifying_with_driverId = qualifying_with_driverId.merge(
-    races_sub,
-    left_on=['Year', 'Round'],
-    right_on=['Year', 'Round'],
-    how='left'
-)
-# If a raceId column already exists, prefer the existing one and fill any missing values from the merged column
-if 'raceId' in qualifying_with_driverId.columns and 'raceId_from_races' in qualifying_with_driverId.columns:
-    qualifying_with_driverId['raceId'] = qualifying_with_driverId['raceId'].fillna(qualifying_with_driverId['raceId_from_races'])
-    qualifying_with_driverId.drop(columns=['raceId_from_races'], inplace=True)
-elif 'raceId_from_races' in qualifying_with_driverId.columns:
-    qualifying_with_driverId.rename(columns={'raceId_from_races': 'raceId'}, inplace=True)
-
-# Fill missing constructorId using race_results (if raceId and driverId match present in race_results)
-if 'constructorId' in qualifying_with_driverId.columns:
-    missing_ctor_mask = qualifying_with_driverId['constructorId'].isnull() & qualifying_with_driverId['raceId'].notna()
-    if missing_ctor_mask.any():
-        # build mapping from (raceId, driverId) -> constructorId
-        rr_map = race_results[['raceId', 'driverId', 'constructorId']].dropna()
-        rr_map = rr_map.astype({'raceId': 'int64'})
-        rr_key = rr_map.set_index(['raceId', 'driverId'])['constructorId'].to_dict()
-
-        def _infer_constructor(row):
-            try:
-                key = (int(row['raceId']), row['driverId'])
-            except Exception:
-                return row['constructorId']
-            return rr_key.get(key, row['constructorId'])
-
-        inferred_constructors = qualifying_with_driverId.loc[missing_ctor_mask].apply(_infer_constructor, axis=1)
-        # An all-missing lookup can be inferred as float by pandas, even for string IDs.
-        qualifying_with_driverId.loc[missing_ctor_mask, 'constructorId'] = inferred_constructors.astype('string')
 
 # Fill constructorName from constructors mapping when missing
 ctor_map = constructors.set_index('id')['name'].to_dict()
@@ -538,11 +462,16 @@ for col in expected_columns:
     if col not in qualifying_with_driverId.columns:
         qualifying_with_driverId[col] = pd.NA
 
-qualifying_with_driverId.to_csv(
-    path.join(DATA_DIR, 'all_qualifying_races.csv'),
-    sep='\t',
-    index=False,
-    columns=expected_columns,
-)
+# Replace the export only after validation and a complete write.
+with NamedTemporaryFile(dir=DATA_DIR, delete=False) as output:
+    pending_path = output.name
+try:
+    qualifying_with_driverId.to_csv(pending_path, sep='\t', index=False, columns=expected_columns)
+    os.replace(pending_path, csv_path)
+finally:
+    if path.exists(pending_path):
+        os.unlink(pending_path)
 
-print("Qualifying results processed and saved to all_qualifying_races.csv")
+print(f"Saved qualifying results, including {len(qualifying_results_list)} new sessions.")
+if rate_limit_hit:
+    print("Rate limit reached. Run again to continue fetching qualifying data.")
