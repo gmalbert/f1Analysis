@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T13:53:51.835394+00:00",
+    "generated_at": "2026-12-06T05:10:34.973377+00:00",
     "model_type": "XGBoost",
     "folds": 5,
     "validation": "race-grouped expanding window with one-event embargo",
@@ -12,8 +12,8 @@
     }
   },
   "position_cv": {
-    "mse_mean": 9.400275912297195,
-    "mse_std": 9.01507536671118,
+    "mse_mean": 9.332468172871092,
+    "mse_std": 8.879565232908085,
     "sample_count": 4149
   },
   "dnf_validation": {
@@ -29,15 +29,15 @@
   },
   "holdout": {
     "metrics": {
-      "mse": 34.96649369168502,
-      "r2": 0.02466460320584074,
-      "mae": 3.6970524897923576,
-      "mean_error": -1.7004785509912286
+      "mse": 34.914398990107266,
+      "r2": 0.026117703047140783,
+      "mae": 3.695777891978289,
+      "mean_error": -1.7138242432602038
     },
     "position_mae": {
-      "Podium (1-3)": 7.7314648465315505,
-      "Winners": 0.8332438080207162,
-      "Points (1-10)": 4.407374016150017
+      "Podium (1-3)": 7.734106198549271,
+      "Winners": 0.8456285803214364,
+      "Points (1-10)": 4.408945968105096
     },
     "rows": [
       {
@@ -415,1541 +415,1541 @@
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 10.665210723876953,
-        "Error": 1.3347892761230469
+        "PredictedFinalPosition": 10.63699722290039,
+        "Error": 1.3630027770996094
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 8.369304656982422,
-        "Error": -0.3693046569824219
+        "PredictedFinalPosition": 8.219367980957031,
+        "Error": -0.21936798095703125
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 11.477922439575195,
-        "Error": 3.5220775604248047
+        "PredictedFinalPosition": 11.478806495666504,
+        "Error": 3.521193504333496
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 3.749520778656006,
-        "Error": -0.7495207786560059
+        "PredictedFinalPosition": 3.9741759300231934,
+        "Error": -0.9741759300231934
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 8.261343955993652,
-        "Error": 2.7386560440063477
+        "PredictedFinalPosition": 8.059175491333008,
+        "Error": 2.940824508666992
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.402910232543945,
-        "Error": -13.402910232543945
+        "PredictedFinalPosition": 13.629350662231445,
+        "Error": -13.629350662231445
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 14.81139087677002,
-        "Error": -0.8113908767700195
+        "PredictedFinalPosition": 14.755716323852539,
+        "Error": -0.7557163238525391
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 7.769766330718994,
-        "Error": 1.2302336692810059
+        "PredictedFinalPosition": 7.793126583099365,
+        "Error": 1.2068734169006348
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 2.576969623565674,
-        "Error": -1.5769696235656738
+        "PredictedFinalPosition": 2.6362366676330566,
+        "Error": -1.6362366676330566
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 11.486307144165039,
-        "Error": -11.486307144165039
+        "PredictedFinalPosition": 11.56396770477295,
+        "Error": -11.56396770477295
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 2.900062084197998,
-        "Error": -0.900062084197998
+        "PredictedFinalPosition": 3.0181519985198975,
+        "Error": -1.0181519985198975
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 11.38217830657959,
-        "Error": -11.38217830657959
+        "PredictedFinalPosition": 11.584702491760254,
+        "Error": -11.584702491760254
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 6.875397205352783,
-        "Error": -1.8753972053527832
+        "PredictedFinalPosition": 7.007012844085693,
+        "Error": -2.0070128440856934
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 5.823641300201416,
-        "Error": -1.823641300201416
+        "PredictedFinalPosition": 5.895971775054932,
+        "Error": -1.8959717750549316
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 8.105154037475586,
-        "Error": 4.894845962524414
+        "PredictedFinalPosition": 8.129915237426758,
+        "Error": 4.870084762573242
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 7.715660572052002,
-        "Error": -1.715660572052002
+        "PredictedFinalPosition": 7.724543571472168,
+        "Error": -1.724543571472168
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 11.8702392578125,
-        "Error": -11.8702392578125
+        "PredictedFinalPosition": 11.937311172485352,
+        "Error": -11.937311172485352
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 8.086437225341797,
-        "Error": -1.0864372253417969
+        "PredictedFinalPosition": 8.070552825927734,
+        "Error": -1.0705528259277344
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.396677017211914,
-        "Error": -13.396677017211914
+        "PredictedFinalPosition": 13.262517929077148,
+        "Error": -13.262517929077148
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 10.984736442565918,
-        "Error": -0.984736442565918
+        "PredictedFinalPosition": 10.903189659118652,
+        "Error": -0.9031896591186523
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 12.220318794250488,
-        "Error": 3.7796812057495117
+        "PredictedFinalPosition": 12.193248748779297,
+        "Error": 3.806751251220703
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.887173652648926,
-        "Error": -14.887173652648926
+        "PredictedFinalPosition": 15.089058876037598,
+        "Error": -15.089058876037598
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.257041931152344,
-        "Error": -13.257041931152344
+        "PredictedFinalPosition": 13.138620376586914,
+        "Error": -13.138620376586914
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 11.815664291381836,
-        "Error": 0.18433570861816406
+        "PredictedFinalPosition": 11.724370956420898,
+        "Error": 0.27562904357910156
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 11.626230239868164,
-        "Error": -2.626230239868164
+        "PredictedFinalPosition": 11.615120887756348,
+        "Error": -2.6151208877563477
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 3.4987452030181885,
-        "Error": 0.5012547969818115
+        "PredictedFinalPosition": 3.771240234375,
+        "Error": 0.228759765625
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 11.27070426940918,
-        "Error": 2.7292957305908203
+        "PredictedFinalPosition": 11.746302604675293,
+        "Error": 2.253697395324707
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.583820343017578,
-        "Error": -13.583820343017578
+        "PredictedFinalPosition": 13.459113121032715,
+        "Error": -13.459113121032715
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 9.240429878234863,
-        "Error": 0.7595701217651367
+        "PredictedFinalPosition": 8.9456148147583,
+        "Error": 1.0543851852416992
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.665142059326172,
-        "Error": -13.665142059326172
+        "PredictedFinalPosition": 13.391585350036621,
+        "Error": -13.391585350036621
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 1.6113210916519165,
-        "Error": 0.3886789083480835
+        "PredictedFinalPosition": 1.7818101644515991,
+        "Error": 0.21818983554840088
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 8.607659339904785,
-        "Error": -0.6076593399047852
+        "PredictedFinalPosition": 9.163551330566406,
+        "Error": -1.1635513305664062
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 1.0350399017333984,
-        "Error": -0.03503990173339844
+        "PredictedFinalPosition": 1.2023111581802368,
+        "Error": -0.20231115818023682
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.350883483886719,
-        "Error": -14.350883483886719
+        "PredictedFinalPosition": 14.50503158569336,
+        "Error": -14.50503158569336
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.59254264831543,
-        "Error": -13.59254264831543
+        "PredictedFinalPosition": 13.585606575012207,
+        "Error": -13.585606575012207
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 2.2167181968688965,
-        "Error": 0.7832818031311035
+        "PredictedFinalPosition": 2.395087242126465,
+        "Error": 0.6049127578735352
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 9.442572593688965,
-        "Error": -2.442572593688965
+        "PredictedFinalPosition": 9.326251983642578,
+        "Error": -2.326251983642578
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.631169319152832,
-        "Error": -13.631169319152832
+        "PredictedFinalPosition": 13.757976531982422,
+        "Error": -13.757976531982422
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 9.806570053100586,
-        "Error": 1.193429946899414
+        "PredictedFinalPosition": 10.015911102294922,
+        "Error": 0.9840888977050781
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 7.44268274307251,
-        "Error": -2.4426827430725098
+        "PredictedFinalPosition": 7.4198079109191895,
+        "Error": -2.4198079109191895
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.667019844055176,
-        "Error": -12.667019844055176
+        "PredictedFinalPosition": 12.394110679626465,
+        "Error": -12.394110679626465
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 8.014958381652832,
-        "Error": -2.014958381652832
+        "PredictedFinalPosition": 7.905641078948975,
+        "Error": -1.9056410789489746
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 12.31469440460205,
-        "Error": 2.685305595397949
+        "PredictedFinalPosition": 12.289260864257812,
+        "Error": 2.7107391357421875
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 12.092105865478516,
-        "Error": 0.9078941345214844
+        "PredictedFinalPosition": 12.117734909057617,
+        "Error": 0.8822650909423828
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 20.0,
-        "PredictedFinalPosition": 12.99902629852295,
-        "Error": 7.000973701477051
+        "PredictedFinalPosition": 12.9160795211792,
+        "Error": 7.083920478820801
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 12.031586647033691,
-        "Error": 1.9684133529663086
+        "PredictedFinalPosition": 12.033049583435059,
+        "Error": 1.9669504165649414
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 13.178640365600586,
-        "Error": 1.821359634399414
+        "PredictedFinalPosition": 13.092110633850098,
+        "Error": 1.9078893661499023
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 2.790790319442749,
-        "Error": 0.20920968055725098
+        "PredictedFinalPosition": 2.8879361152648926,
+        "Error": 0.11206388473510742
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 10.562256813049316,
-        "Error": -0.5622568130493164
+        "PredictedFinalPosition": 10.359609603881836,
+        "Error": -0.35960960388183594
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 18.0,
-        "PredictedFinalPosition": 13.010909080505371,
-        "Error": 4.989090919494629
+        "PredictedFinalPosition": 12.974884986877441,
+        "Error": 5.025115013122559
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 13.495927810668945,
-        "Error": 2.5040721893310547
+        "PredictedFinalPosition": 13.224151611328125,
+        "Error": 2.775848388671875
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 12.21603012084961,
-        "Error": 0.7839698791503906
+        "PredictedFinalPosition": 12.212886810302734,
+        "Error": 0.7871131896972656
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 1.7912120819091797,
-        "Error": 2.2087879180908203
+        "PredictedFinalPosition": 1.895420789718628,
+        "Error": 2.104579210281372
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 8.624674797058105,
-        "Error": 3.3753252029418945
+        "PredictedFinalPosition": 8.702473640441895,
+        "Error": 3.2975263595581055
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 0.9041711091995239,
-        "Error": 0.09582889080047607
+        "PredictedFinalPosition": 0.9383295774459839,
+        "Error": 0.06167042255401611
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 16.420583724975586,
-        "Error": -16.420583724975586
+        "PredictedFinalPosition": 16.383317947387695,
+        "Error": -16.383317947387695
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 4.157872676849365,
-        "Error": 0.8421273231506348
+        "PredictedFinalPosition": 4.360564708709717,
+        "Error": 0.6394352912902832
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 4.114874362945557,
-        "Error": 1.8851256370544434
+        "PredictedFinalPosition": 4.215975284576416,
+        "Error": 1.784024715423584
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 12.283686637878418,
-        "Error": -3.283686637878418
+        "PredictedFinalPosition": 12.191007614135742,
+        "Error": -3.191007614135742
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 5.470794677734375,
-        "Error": 2.529205322265625
+        "PredictedFinalPosition": 5.810353755950928,
+        "Error": 2.1896462440490723
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 12.13438606262207,
-        "Error": -1.1343860626220703
+        "PredictedFinalPosition": 11.932042121887207,
+        "Error": -0.932042121887207
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.670825958251953,
-        "Error": -13.670825958251953
+        "PredictedFinalPosition": 13.652698516845703,
+        "Error": -13.652698516845703
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 3.0377838611602783,
-        "Error": -1.0377838611602783
+        "PredictedFinalPosition": 3.279876470565796,
+        "Error": -1.279876470565796
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 6.630035877227783,
-        "Error": 0.3699641227722168
+        "PredictedFinalPosition": 6.86254358291626,
+        "Error": 0.13745641708374023
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 17.0,
-        "PredictedFinalPosition": 13.257654190063477,
-        "Error": 3.7423458099365234
+        "PredictedFinalPosition": 13.379415512084961,
+        "Error": 3.620584487915039
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 19.0,
-        "PredictedFinalPosition": 15.012480735778809,
-        "Error": 3.9875192642211914
+        "PredictedFinalPosition": 15.114347457885742,
+        "Error": 3.885652542114258
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 12.325343132019043,
-        "Error": -2.325343132019043
+        "PredictedFinalPosition": 12.260418891906738,
+        "Error": -2.2604188919067383
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 13.30535888671875,
-        "Error": 0.69464111328125
+        "PredictedFinalPosition": 13.421513557434082,
+        "Error": 0.578486442565918
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 11.109293937683105,
-        "Error": -2.1092939376831055
+        "PredictedFinalPosition": 11.350457191467285,
+        "Error": -2.350457191467285
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 6.748382091522217,
-        "Error": 1.2516179084777832
+        "PredictedFinalPosition": 6.81665563583374,
+        "Error": 1.1833443641662598
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 11.135208129882812,
-        "Error": 1.8647918701171875
+        "PredictedFinalPosition": 11.090677261352539,
+        "Error": 1.909322738647461
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 13.419553756713867,
-        "Error": 1.5804462432861328
+        "PredictedFinalPosition": 13.194857597351074,
+        "Error": 1.8051424026489258
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 7.828627109527588,
-        "Error": -0.8286271095275879
+        "PredictedFinalPosition": 7.905778408050537,
+        "Error": -0.9057784080505371
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 13.315017700195312,
-        "Error": -1.3150177001953125
+        "PredictedFinalPosition": 13.615364074707031,
+        "Error": -1.6153640747070312
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 4.020117282867432,
-        "Error": -0.02011728286743164
+        "PredictedFinalPosition": 4.1331024169921875,
+        "Error": -0.1331024169921875
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 10.50117301940918,
-        "Error": -10.50117301940918
+        "PredictedFinalPosition": 10.57373332977295,
+        "Error": -10.57373332977295
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 1.183359980583191,
-        "Error": -0.18335998058319092
+        "PredictedFinalPosition": 1.2862468957901,
+        "Error": -0.2862468957901001
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 17.0,
-        "PredictedFinalPosition": 14.703353881835938,
-        "Error": 2.2966461181640625
+        "PredictedFinalPosition": 14.389559745788574,
+        "Error": 2.610440254211426
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 2.5598413944244385,
-        "Error": -0.5598413944244385
+        "PredictedFinalPosition": 2.7496864795684814,
+        "Error": -0.7496864795684814
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 7.690013885498047,
-        "Error": -1.6900138854980469
+        "PredictedFinalPosition": 7.819637775421143,
+        "Error": -1.8196377754211426
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 11.090965270996094,
-        "Error": -11.090965270996094
+        "PredictedFinalPosition": 10.901103973388672,
+        "Error": -10.901103973388672
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 4.2624125480651855,
-        "Error": 0.7375874519348145
+        "PredictedFinalPosition": 4.6655683517456055,
+        "Error": 0.33443164825439453
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.091504096984863,
-        "Error": -13.091504096984863
+        "PredictedFinalPosition": 12.599627494812012,
+        "Error": -12.599627494812012
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 10.138496398925781,
-        "Error": 0.8615036010742188
+        "PredictedFinalPosition": 9.988347053527832,
+        "Error": 1.011652946472168
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 4.771292209625244,
-        "Error": -1.7712922096252441
+        "PredictedFinalPosition": 4.838669776916504,
+        "Error": -1.838669776916504
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.311805725097656,
-        "Error": -12.311805725097656
+        "PredictedFinalPosition": 12.221766471862793,
+        "Error": -12.221766471862793
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 13.28349494934082,
-        "Error": 2.7165050506591797
+        "PredictedFinalPosition": 13.482308387756348,
+        "Error": 2.5176916122436523
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 18.0,
-        "PredictedFinalPosition": 16.415971755981445,
-        "Error": 1.5840282440185547
+        "PredictedFinalPosition": 16.360960006713867,
+        "Error": 1.6390399932861328
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.537821769714355,
-        "Error": -13.537821769714355
+        "PredictedFinalPosition": 13.201160430908203,
+        "Error": -13.201160430908203
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 11.522391319274902,
-        "Error": -11.522391319274902
+        "PredictedFinalPosition": 11.63565731048584,
+        "Error": -11.63565731048584
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 10.125761985778809,
-        "Error": -1.1257619857788086
+        "PredictedFinalPosition": 10.160670280456543,
+        "Error": -1.160670280456543
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 6.808624267578125,
-        "Error": -2.808624267578125
+        "PredictedFinalPosition": 7.130279541015625,
+        "Error": -3.130279541015625
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 11.805561065673828,
-        "Error": 2.194438934326172
+        "PredictedFinalPosition": 12.179622650146484,
+        "Error": 1.8203773498535156
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.014859199523926,
-        "Error": -13.014859199523926
+        "PredictedFinalPosition": 13.195079803466797,
+        "Error": -13.195079803466797
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 10.872376441955566,
-        "Error": -4.872376441955566
+        "PredictedFinalPosition": 10.929588317871094,
+        "Error": -4.929588317871094
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 12.214784622192383,
-        "Error": 0.7852153778076172
+        "PredictedFinalPosition": 12.245198249816895,
+        "Error": 0.7548017501831055
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.090775489807129,
-        "Error": -12.090775489807129
+        "PredictedFinalPosition": 12.178614616394043,
+        "Error": -12.178614616394043
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 8.855062484741211,
-        "Error": -3.855062484741211
+        "PredictedFinalPosition": 9.009424209594727,
+        "Error": -4.009424209594727
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 2.0199835300445557,
-        "Error": -1.0199835300445557
+        "PredictedFinalPosition": 1.9735629558563232,
+        "Error": -0.9735629558563232
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 9.724824905395508,
-        "Error": 5.275175094604492
+        "PredictedFinalPosition": 9.942456245422363,
+        "Error": 5.057543754577637
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.435120582580566,
-        "Error": -14.435120582580566
+        "PredictedFinalPosition": 14.47632122039795,
+        "Error": -14.47632122039795
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 3.623521089553833,
-        "Error": -1.623521089553833
+        "PredictedFinalPosition": 3.683326005935669,
+        "Error": -1.683326005935669
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 9.540064811706543,
-        "Error": -2.540064811706543
+        "PredictedFinalPosition": 9.775397300720215,
+        "Error": -2.775397300720215
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 5.246484279632568,
-        "Error": -2.2464842796325684
+        "PredictedFinalPosition": 5.404380798339844,
+        "Error": -2.4043807983398438
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 10.31867790222168,
-        "Error": 1.6813220977783203
+        "PredictedFinalPosition": 10.256309509277344,
+        "Error": 1.7436904907226562
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 10.337418556213379,
-        "Error": -0.3374185562133789
+        "PredictedFinalPosition": 10.332975387573242,
+        "Error": -0.3329753875732422
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 7.545220851898193,
-        "Error": 3.4547791481018066
+        "PredictedFinalPosition": 7.707740783691406,
+        "Error": 3.2922592163085938
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 9.950769424438477,
-        "Error": -1.9507694244384766
+        "PredictedFinalPosition": 9.84434700012207,
+        "Error": -1.8443470001220703
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.631020545959473,
-        "Error": -14.631020545959473
+        "PredictedFinalPosition": 14.591789245605469,
+        "Error": -14.591789245605469
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 13.085539817810059,
-        "Error": 2.9144601821899414
+        "PredictedFinalPosition": 13.19890022277832,
+        "Error": 2.8010997772216797
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 8.67080307006836,
-        "Error": -0.6708030700683594
+        "PredictedFinalPosition": 8.522582054138184,
+        "Error": -0.5225820541381836
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 6.675205230712891,
-        "Error": -0.6752052307128906
+        "PredictedFinalPosition": 6.5652289390563965,
+        "Error": -0.5652289390563965
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 12.004383087158203,
-        "Error": 3.995616912841797
+        "PredictedFinalPosition": 11.688724517822266,
+        "Error": 4.311275482177734
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.631622314453125,
-        "Error": -13.631622314453125
+        "PredictedFinalPosition": 13.558634757995605,
+        "Error": -13.558634757995605
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 9.984665870666504,
-        "Error": -0.9846658706665039
+        "PredictedFinalPosition": 9.867939949035645,
+        "Error": -0.8679399490356445
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 12.819778442382812,
-        "Error": -2.8197784423828125
+        "PredictedFinalPosition": 12.845110893249512,
+        "Error": -2.8451108932495117
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 11.638530731201172,
-        "Error": 2.361469268798828
+        "PredictedFinalPosition": 11.131754875183105,
+        "Error": 2.8682451248168945
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 11.921692848205566,
-        "Error": -0.9216928482055664
+        "PredictedFinalPosition": 11.849596977233887,
+        "Error": -0.8495969772338867
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 8.41175365447998,
-        "Error": 3.5882463455200195
+        "PredictedFinalPosition": 8.562929153442383,
+        "Error": 3.437070846557617
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 3.3455252647399902,
-        "Error": -0.34552526473999023
+        "PredictedFinalPosition": 3.329747200012207,
+        "Error": -0.32974720001220703
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 2.4165537357330322,
-        "Error": -1.4165537357330322
+        "PredictedFinalPosition": 2.236159563064575,
+        "Error": -1.2361595630645752
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.753414154052734,
-        "Error": -14.753414154052734
+        "PredictedFinalPosition": 14.76944637298584,
+        "Error": -14.76944637298584
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.374001502990723,
-        "Error": -12.374001502990723
+        "PredictedFinalPosition": 12.421268463134766,
+        "Error": -12.421268463134766
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 2.7320117950439453,
-        "Error": -0.7320117950439453
+        "PredictedFinalPosition": 2.9022438526153564,
+        "Error": -0.9022438526153564
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 5.942429065704346,
-        "Error": -0.9424290657043457
+        "PredictedFinalPosition": 5.891707420349121,
+        "Error": -0.8917074203491211
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.707478523254395,
-        "Error": -13.707478523254395
+        "PredictedFinalPosition": 13.807790756225586,
+        "Error": -13.807790756225586
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 11.4668550491333,
-        "Error": 1.5331449508666992
+        "PredictedFinalPosition": 11.071249008178711,
+        "Error": 1.928750991821289
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.66874885559082,
-        "Error": -14.66874885559082
+        "PredictedFinalPosition": 14.805750846862793,
+        "Error": -14.805750846862793
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 4.145055770874023,
-        "Error": -0.14505577087402344
+        "PredictedFinalPosition": 4.405399799346924,
+        "Error": -0.40539979934692383
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 6.210870265960693,
-        "Error": 0.7891297340393066
+        "PredictedFinalPosition": 5.941773414611816,
+        "Error": 1.0582265853881836
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 11.80986499786377,
-        "Error": 3.1901350021362305
+        "PredictedFinalPosition": 11.814845085144043,
+        "Error": 3.185154914855957
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.634108543395996,
-        "Error": -13.634108543395996
+        "PredictedFinalPosition": 13.7599515914917,
+        "Error": -13.7599515914917
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.008193016052246,
-        "Error": -14.008193016052246
+        "PredictedFinalPosition": 13.934398651123047,
+        "Error": -13.934398651123047
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 8.809990882873535,
-        "Error": 0.19000911712646484
+        "PredictedFinalPosition": 8.817294120788574,
+        "Error": 0.18270587921142578
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 11.99201774597168,
-        "Error": 0.007982254028320312
+        "PredictedFinalPosition": 11.799888610839844,
+        "Error": 0.20011138916015625
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 12.40156364440918,
-        "Error": 2.5984363555908203
+        "PredictedFinalPosition": 12.402262687683105,
+        "Error": 2.5977373123168945
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 12.866425514221191,
-        "Error": 0.1335744857788086
+        "PredictedFinalPosition": 12.969532012939453,
+        "Error": 0.030467987060546875
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.371402740478516,
-        "Error": -14.371402740478516
+        "PredictedFinalPosition": 14.424535751342773,
+        "Error": -14.424535751342773
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 10.461272239685059,
-        "Error": -0.4612722396850586
+        "PredictedFinalPosition": 10.419687271118164,
+        "Error": -0.41968727111816406
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 10.966032981872559,
-        "Error": 0.033967018127441406
+        "PredictedFinalPosition": 11.05833625793457,
+        "Error": -0.05833625793457031
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 2.9857406616210938,
-        "Error": -0.9857406616210938
+        "PredictedFinalPosition": 3.069258689880371,
+        "Error": -1.069258689880371
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 5.502102851867676,
-        "Error": 0.4978971481323242
+        "PredictedFinalPosition": 5.381938457489014,
+        "Error": 0.6180615425109863
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 13.08270263671875,
-        "Error": 2.91729736328125
+        "PredictedFinalPosition": 13.053048133850098,
+        "Error": 2.9469518661499023
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.132528305053711,
-        "Error": -13.132528305053711
+        "PredictedFinalPosition": 12.96923828125,
+        "Error": -12.96923828125
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 5.313475131988525,
-        "Error": -2.3134751319885254
+        "PredictedFinalPosition": 5.466249942779541,
+        "Error": -2.466249942779541
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 1.2875021696090698,
-        "Error": -0.2875021696090698
+        "PredictedFinalPosition": 1.4391964673995972,
+        "Error": -0.43919646739959717
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 8.514527320861816,
-        "Error": -0.5145273208618164
+        "PredictedFinalPosition": 8.394684791564941,
+        "Error": -0.3946847915649414
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 6.083979606628418,
-        "Error": -2.083979606628418
+        "PredictedFinalPosition": 6.139798641204834,
+        "Error": -2.139798641204834
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.649547576904297,
-        "Error": -12.649547576904297
+        "PredictedFinalPosition": 12.22308349609375,
+        "Error": -12.22308349609375
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 17.0,
-        "PredictedFinalPosition": 15.843822479248047,
-        "Error": 1.1561775207519531
+        "PredictedFinalPosition": 15.220080375671387,
+        "Error": 1.7799196243286133
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 6.962116241455078,
-        "Error": -1.9621162414550781
+        "PredictedFinalPosition": 6.923773765563965,
+        "Error": -1.9237737655639648
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 10.1327543258667,
-        "Error": -3.132754325866699
+        "PredictedFinalPosition": 10.329307556152344,
+        "Error": -3.3293075561523438
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 12.10488224029541,
-        "Error": 1.8951177597045898
+        "PredictedFinalPosition": 12.034021377563477,
+        "Error": 1.9659786224365234
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.32724380493164,
-        "Error": -14.32724380493164
+        "PredictedFinalPosition": 14.613086700439453,
+        "Error": -14.613086700439453
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 17.0,
-        "PredictedFinalPosition": 12.793107032775879,
-        "Error": 4.206892967224121
+        "PredictedFinalPosition": 12.716886520385742,
+        "Error": 4.283113479614258
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 7.94628381729126,
-        "Error": 2.0537161827087402
+        "PredictedFinalPosition": 7.882961273193359,
+        "Error": 2.1170387268066406
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.589004516601562,
-        "Error": -13.589004516601562
+        "PredictedFinalPosition": 13.52918815612793,
+        "Error": -13.52918815612793
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 5.399473190307617,
-        "Error": 2.600526809692383
+        "PredictedFinalPosition": 5.461775302886963,
+        "Error": 2.538224697113037
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 10.493892669677734,
-        "Error": 5.506107330322266
+        "PredictedFinalPosition": 10.53699779510498,
+        "Error": 5.4630022048950195
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 18.0,
-        "PredictedFinalPosition": 13.278951644897461,
-        "Error": 4.721048355102539
+        "PredictedFinalPosition": 13.385028839111328,
+        "Error": 4.614971160888672
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 12.642765998840332,
-        "Error": 2.357234001159668
+        "PredictedFinalPosition": 12.727948188781738,
+        "Error": 2.2720518112182617
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 9.049558639526367,
-        "Error": 1.9504413604736328
+        "PredictedFinalPosition": 9.047661781311035,
+        "Error": 1.9523382186889648
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 1.2340366840362549,
-        "Error": -0.23403668403625488
+        "PredictedFinalPosition": 1.2129309177398682,
+        "Error": -0.21293091773986816
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 7.4254279136657715,
-        "Error": -1.4254279136657715
+        "PredictedFinalPosition": 7.530951976776123,
+        "Error": -1.530951976776123
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 2.615849733352661,
-        "Error": 0.38415026664733887
+        "PredictedFinalPosition": 2.771577835083008,
+        "Error": 0.2284221649169922
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 14.151416778564453,
-        "Error": -14.151416778564453
+        "PredictedFinalPosition": 13.653800010681152,
+        "Error": -13.653800010681152
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 6.130697250366211,
-        "Error": 0.8693027496337891
+        "PredictedFinalPosition": 5.960052967071533,
+        "Error": 1.0399470329284668
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 5.092743396759033,
-        "Error": -0.0927433967590332
+        "PredictedFinalPosition": 4.8904500007629395,
+        "Error": 0.10954999923706055
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 6.491771221160889,
-        "Error": 2.5082287788391113
+        "PredictedFinalPosition": 6.3209028244018555,
+        "Error": 2.6790971755981445
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 2.6878821849823,
-        "Error": -0.6878821849822998
+        "PredictedFinalPosition": 2.637162446975708,
+        "Error": -0.637162446975708
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 11.413284301757812,
-        "Error": 0.5867156982421875
+        "PredictedFinalPosition": 11.357443809509277,
+        "Error": 0.6425561904907227
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 9.981539726257324,
-        "Error": 4.018460273742676
+        "PredictedFinalPosition": 10.042107582092285,
+        "Error": 3.957892417907715
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 5.794276714324951,
-        "Error": -1.7942767143249512
+        "PredictedFinalPosition": 5.831661224365234,
+        "Error": -1.8316612243652344
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 9.778069496154785,
-        "Error": 3.221930503845215
+        "PredictedFinalPosition": 9.775041580200195,
+        "Error": 3.2249584197998047
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.968504905700684,
-        "Error": -12.968504905700684
+        "PredictedFinalPosition": 13.151533126831055,
+        "Error": -13.151533126831055
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.844266891479492,
-        "Error": -13.844266891479492
+        "PredictedFinalPosition": 13.853882789611816,
+        "Error": -13.853882789611816
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 13.549921035766602,
-        "Error": -13.549921035766602
+        "PredictedFinalPosition": 13.566628456115723,
+        "Error": -13.566628456115723
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 6.829040050506592,
-        "Error": 0.1709599494934082
+        "PredictedFinalPosition": 6.87090539932251,
+        "Error": 0.12909460067749023
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 17.0,
-        "PredictedFinalPosition": 12.081299781799316,
-        "Error": 4.918700218200684
+        "PredictedFinalPosition": 12.133371353149414,
+        "Error": 4.866628646850586
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 2.898073434829712,
-        "Error": -1.898073434829712
+        "PredictedFinalPosition": 2.988527536392212,
+        "Error": -1.988527536392212
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 11.865260124206543,
-        "Error": 1.134739875793457
+        "PredictedFinalPosition": 12.008661270141602,
+        "Error": 0.9913387298583984
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 18.0,
-        "PredictedFinalPosition": 9.377883911132812,
-        "Error": 8.622116088867188
+        "PredictedFinalPosition": 9.498861312866211,
+        "Error": 8.501138687133789
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 10.259747505187988,
-        "Error": -1.2597475051879883
+        "PredictedFinalPosition": 10.113062858581543,
+        "Error": -1.113062858581543
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 6.044548034667969,
-        "Error": 1.9554519653320312
+        "PredictedFinalPosition": 6.076022148132324,
+        "Error": 1.9239778518676758
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 3.7661328315734863,
-        "Error": -1.7661328315734863
+        "PredictedFinalPosition": 3.832268714904785,
+        "Error": -1.8322687149047852
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 6.136669635772705,
-        "Error": -1.136669635772705
+        "PredictedFinalPosition": 6.1224751472473145,
+        "Error": -1.1224751472473145
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 10.637537956237793,
-        "Error": 4.362462043762207
+        "PredictedFinalPosition": 10.850821495056152,
+        "Error": 4.149178504943848
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 19.0,
-        "PredictedFinalPosition": 14.79068374633789,
-        "Error": 4.209316253662109
+        "PredictedFinalPosition": 15.077875137329102,
+        "Error": 3.9221248626708984
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 5.954144477844238,
-        "Error": -1.9541444778442383
+        "PredictedFinalPosition": 6.108823299407959,
+        "Error": -2.108823299407959
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 3.535799026489258,
-        "Error": -0.5357990264892578
+        "PredictedFinalPosition": 3.709813356399536,
+        "Error": -0.7098133563995361
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 5.911617755889893,
-        "Error": 0.08838224411010742
+        "PredictedFinalPosition": 5.829134464263916,
+        "Error": 0.17086553573608398
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 20.0,
-        "PredictedFinalPosition": 14.421819686889648,
-        "Error": 5.578180313110352
+        "PredictedFinalPosition": 14.500207901000977,
+        "Error": 5.499792098999023
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.195866584777832,
-        "Error": -12.195866584777832
+        "PredictedFinalPosition": 12.273722648620605,
+        "Error": -12.273722648620605
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 11.013440132141113,
-        "Error": 0.9865598678588867
+        "PredictedFinalPosition": 11.011837005615234,
+        "Error": 0.9881629943847656
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 11.197715759277344,
-        "Error": -0.19771575927734375
+        "PredictedFinalPosition": 11.090898513793945,
+        "Error": -0.09089851379394531
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 10.582880973815918,
-        "Error": -0.582880973815918
+        "PredictedFinalPosition": 10.508142471313477,
+        "Error": -0.5081424713134766
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 12.164705276489258,
-        "Error": 1.8352947235107422
+        "PredictedFinalPosition": 12.443302154541016,
+        "Error": 1.5566978454589844
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 12.501309394836426,
-        "Error": 3.498690605163574
+        "PredictedFinalPosition": 12.669790267944336,
+        "Error": 3.330209732055664
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Alexander Albon",
         "ActualFinalPosition": 15.0,
-        "PredictedFinalPosition": 11.64349365234375,
-        "Error": 3.35650634765625
+        "PredictedFinalPosition": 11.733048439025879,
+        "Error": 3.266951560974121
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Arvid Lindblad",
         "ActualFinalPosition": 9.0,
-        "PredictedFinalPosition": 9.216172218322754,
-        "Error": -0.2161722183227539
+        "PredictedFinalPosition": 9.207161903381348,
+        "Error": -0.20716190338134766
       },
       {
         "constructorName": "Williams",
         "resultsDriverName": "Carlos Sainz Jr.",
         "ActualFinalPosition": 16.0,
-        "PredictedFinalPosition": 13.53882122039795,
-        "Error": 2.461178779602051
+        "PredictedFinalPosition": 13.96688461303711,
+        "Error": 2.0331153869628906
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Charles Leclerc",
         "ActualFinalPosition": 2.0,
-        "PredictedFinalPosition": 2.044231414794922,
-        "Error": -0.044231414794921875
+        "PredictedFinalPosition": 2.0708272457122803,
+        "Error": -0.07082724571228027
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Esteban Ocon",
         "ActualFinalPosition": 17.0,
-        "PredictedFinalPosition": 13.87088680267334,
-        "Error": 3.12911319732666
+        "PredictedFinalPosition": 14.224544525146484,
+        "Error": 2.7754554748535156
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Fernando Alonso",
         "ActualFinalPosition": 19.0,
-        "PredictedFinalPosition": 12.441340446472168,
-        "Error": 6.558659553527832
+        "PredictedFinalPosition": 12.467392921447754,
+        "Error": 6.532607078552246
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Franco Colapinto",
         "ActualFinalPosition": 10.0,
-        "PredictedFinalPosition": 11.900718688964844,
-        "Error": -1.9007186889648438
+        "PredictedFinalPosition": 12.022553443908691,
+        "Error": -2.0225534439086914
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Gabriel Bortoleto",
         "ActualFinalPosition": 8.0,
-        "PredictedFinalPosition": 6.965141296386719,
-        "Error": 1.0348587036132812
+        "PredictedFinalPosition": 7.243598461151123,
+        "Error": 0.756401538848877
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "George Russell",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 12.288052558898926,
-        "Error": -12.288052558898926
+        "PredictedFinalPosition": 12.198379516601562,
+        "Error": -12.198379516601562
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Isack Hadjar",
         "ActualFinalPosition": 6.0,
-        "PredictedFinalPosition": 6.864758014678955,
-        "Error": -0.8647580146789551
+        "PredictedFinalPosition": 7.313770771026611,
+        "Error": -1.3137707710266113
       },
       {
         "constructorName": "Mercedes",
         "resultsDriverName": "Kimi Antonelli",
         "ActualFinalPosition": 1.0,
-        "PredictedFinalPosition": 0.934041440486908,
-        "Error": 0.06595855951309204
+        "PredictedFinalPosition": 0.9386863112449646,
+        "Error": 0.0613136887550354
       },
       {
         "constructorName": "Aston Martin",
         "resultsDriverName": "Lance Stroll",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 15.348952293395996,
-        "Error": -15.348952293395996
+        "PredictedFinalPosition": 15.136785507202148,
+        "Error": -15.136785507202148
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Lando Norris",
         "ActualFinalPosition": 7.0,
-        "PredictedFinalPosition": 5.315608024597168,
-        "Error": 1.684391975402832
+        "PredictedFinalPosition": 5.739565849304199,
+        "Error": 1.2604341506958008
       },
       {
         "constructorName": "Ferrari",
         "resultsDriverName": "Lewis Hamilton",
         "ActualFinalPosition": 4.0,
-        "PredictedFinalPosition": 4.191191673278809,
-        "Error": -0.1911916732788086
+        "PredictedFinalPosition": 4.331866264343262,
+        "Error": -0.3318662643432617
       },
       {
         "constructorName": "Racing Bulls",
         "resultsDriverName": "Liam Lawson",
         "ActualFinalPosition": 12.0,
-        "PredictedFinalPosition": 10.627227783203125,
-        "Error": 1.372772216796875
+        "PredictedFinalPosition": 10.507012367248535,
+        "Error": 1.4929876327514648
       },
       {
         "constructorName": "Red Bull",
         "resultsDriverName": "Max Verstappen",
         "ActualFinalPosition": 3.0,
-        "PredictedFinalPosition": 1.9681497812271118,
-        "Error": 1.0318502187728882
+        "PredictedFinalPosition": 2.0658066272735596,
+        "Error": 0.9341933727264404
       },
       {
         "constructorName": "Audi",
         "resultsDriverName": "Nico H\u00fclkenberg",
         "ActualFinalPosition": 13.0,
-        "PredictedFinalPosition": 12.525904655456543,
-        "Error": 0.47409534454345703
+        "PredictedFinalPosition": 12.49444580078125,
+        "Error": 0.50555419921875
       },
       {
         "constructorName": "Haas",
         "resultsDriverName": "Oliver Bearman",
         "ActualFinalPosition": 14.0,
-        "PredictedFinalPosition": 14.18592643737793,
-        "Error": -0.1859264373779297
+        "PredictedFinalPosition": 14.365924835205078,
+        "Error": -0.3659248352050781
       },
       {
         "constructorName": "McLaren",
         "resultsDriverName": "Oscar Piastri",
         "ActualFinalPosition": 5.0,
-        "PredictedFinalPosition": 4.548676490783691,
-        "Error": 0.4513235092163086
+        "PredictedFinalPosition": 4.883614540100098,
+        "Error": 0.11638545989990234
       },
       {
         "constructorName": "Alpine",
         "resultsDriverName": "Pierre Gasly",
         "ActualFinalPosition": 11.0,
-        "PredictedFinalPosition": 10.542271614074707,
-        "Error": 0.45772838592529297
+        "PredictedFinalPosition": 10.531989097595215,
+        "Error": 0.46801090240478516
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Sergio P\u00e9rez",
         "ActualFinalPosition": 0.0,
-        "PredictedFinalPosition": 15.229536056518555,
-        "Error": -15.229536056518555
+        "PredictedFinalPosition": 15.499040603637695,
+        "Error": -15.499040603637695
       },
       {
         "constructorName": "Cadillac",
         "resultsDriverName": "Valtteri Bottas",
         "ActualFinalPosition": 18.0,
-        "PredictedFinalPosition": 14.725011825561523,
-        "Error": 3.2749881744384766
+        "PredictedFinalPosition": 15.003499031066895,
+        "Error": 2.9965009689331055
       },
       {
         "constructorName": "Williams",
