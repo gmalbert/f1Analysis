@@ -1,1120 +1,1124 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T06:11:08.350066",
+    "generated_at": "2026-12-13T19:46:59.519362",
     "n_samples_analyzed": 1000,
     "total_features": 450
   },
   "feature_importance": [
     {
       "feature": "race_pace_vs_median",
-      "mean_abs_shap": 1.8183693780180763
+      "mean_abs_shap": 1.7484663822170348
     },
     {
       "feature": "avg_final_position_per_track",
-      "mean_abs_shap": 0.6946363566661949
+      "mean_abs_shap": 0.7597190207056702
     },
     {
       "feature": "grid_x_avg_pit_time",
-      "mean_abs_shap": 0.49895377450643585
+      "mean_abs_shap": 0.4966532592007888
     },
     {
       "feature": "avg_final_position_per_track_constructor",
-      "mean_abs_shap": 0.4978918991329147
-    },
-    {
-      "feature": "podium_form_3_races",
-      "mean_abs_shap": 0.4287706833401693
+      "mean_abs_shap": 0.440977744616661
     },
     {
       "feature": "avgLapPace",
-      "mean_abs_shap": 0.33930079162996263
+      "mean_abs_shap": 0.332122060064785
+    },
+    {
+      "feature": "podium_form_3_races",
+      "mean_abs_shap": 0.3259141887336039
     },
     {
       "feature": "pit_stop_rate",
-      "mean_abs_shap": 0.32065380771809715
-    },
-    {
-      "feature": "last_final_position_per_track",
-      "mean_abs_shap": 0.29545753838447864
+      "mean_abs_shap": 0.2876227560626344
     },
     {
       "feature": "qualPos_x_avg_practicePos",
-      "mean_abs_shap": 0.2720425318671389
+      "mean_abs_shap": 0.2698611719518665
     },
     {
-      "feature": "delta_from_race_avg",
-      "mean_abs_shap": 0.23716280888388877
+      "feature": "last_final_position_per_track",
+      "mean_abs_shap": 0.2291257094690574
     },
     {
       "feature": "championship_position",
-      "mean_abs_shap": 0.21132416303027401
+      "mean_abs_shap": 0.2181429703770204
     },
     {
       "feature": "head_to_head_teammate_performance_delta",
-      "mean_abs_shap": 0.2059374499254163
+      "mean_abs_shap": 0.20429810437986176
+    },
+    {
+      "feature": "delta_from_race_avg",
+      "mean_abs_shap": 0.1948564576990668
     },
     {
       "feature": "championship_position_pressure_factor",
-      "mean_abs_shap": 0.14462606573216616
+      "mean_abs_shap": 0.16492376414947213
     },
     {
       "feature": "recent_form_5_races",
-      "mean_abs_shap": 0.14113555887918913
-    },
-    {
-      "feature": "track_race_pace_std",
-      "mean_abs_shap": 0.12564555076810072
+      "mean_abs_shap": 0.1589663431226509
     },
     {
       "feature": "qualifying_position_vs_constructor_best_at_track",
-      "mean_abs_shap": 0.12512186375018206
+      "mean_abs_shap": 0.13065757164165853
     },
     {
-      "feature": "practice_position_percentile_vs_constructor",
-      "mean_abs_shap": 0.1066344717032975
-    },
-    {
-      "feature": "teammate_practice_delta_at_track",
-      "mean_abs_shap": 0.09836988334525383
-    },
-    {
-      "feature": "driver_avg_qual_pos_at_track",
-      "mean_abs_shap": 0.09620801653282246
-    },
-    {
-      "feature": "pressure_x_recent_form",
-      "mean_abs_shap": 0.09413485045498224
+      "feature": "track_race_pace_std",
+      "mean_abs_shap": 0.10768802522299818
     },
     {
       "feature": "delta_lap_20",
-      "mean_abs_shap": 0.09193093146979811
+      "mean_abs_shap": 0.10708625814728434
     },
     {
-      "feature": "fp2Gap",
-      "mean_abs_shap": 0.08536653270805243
+      "feature": "pressure_x_recent_form",
+      "mean_abs_shap": 0.10134790706122297
     },
     {
-      "feature": "practice_position_std",
-      "mean_abs_shap": 0.0840354131715372
+      "feature": "driver_avg_qual_pos_at_track",
+      "mean_abs_shap": 0.09315942328409291
     },
     {
       "feature": "practice_position_vs_field_worst_at_track",
-      "mean_abs_shap": 0.08157101139277213
+      "mean_abs_shap": 0.08220561021286993
     },
     {
-      "feature": "practice_vs_track_median",
-      "mean_abs_shap": 0.0796620453538373
-    },
-    {
-      "feature": "wins_last_5_races",
-      "mean_abs_shap": 0.07449388419608585
-    },
-    {
-      "feature": "qual_vs_track_avg",
-      "mean_abs_shap": 0.07164958402060435
-    },
-    {
-      "feature": "fp3_position_percentile",
-      "mean_abs_shap": 0.07097206175229513
-    },
-    {
-      "feature": "Delta_FP3",
-      "mean_abs_shap": 0.07065703641045841
+      "feature": "practice_position_percentile_vs_constructor",
+      "mean_abs_shap": 0.08181998615718912
     },
     {
       "feature": "qual_vs_track_median",
-      "mean_abs_shap": 0.06888698687292633
+      "mean_abs_shap": 0.07905957100614902
     },
     {
-      "feature": "last_final_position_per_track_constructor",
-      "mean_abs_shap": 0.06818636810013556
+      "feature": "practice_position_std",
+      "mean_abs_shap": 0.07511191992219533
     },
     {
-      "feature": "q1_pos",
-      "mean_abs_shap": 0.06691066088676449
+      "feature": "fp2Gap",
+      "mean_abs_shap": 0.0746922723658383
     },
     {
-      "feature": "races_with_constructor",
-      "mean_abs_shap": 0.06363013902753588
+      "feature": "practice_vs_track_median",
+      "mean_abs_shap": 0.07449954517930747
     },
     {
-      "feature": "q2_sec",
-      "mean_abs_shap": 0.06338191038817173
+      "feature": "fp3_position_percentile",
+      "mean_abs_shap": 0.07408338638693097
     },
     {
-      "feature": "best_sector3_sec",
-      "mean_abs_shap": 0.06337900957742239
+      "feature": "wins_last_5_races",
+      "mean_abs_shap": 0.0729461438880302
     },
     {
-      "feature": "qual_vs_best_at_track",
-      "mean_abs_shap": 0.06296840652376413
-    },
-    {
-      "feature": "recent_form_x_qual",
-      "mean_abs_shap": 0.06244829529989511
-    },
-    {
-      "feature": "q3_sec",
-      "mean_abs_shap": 0.06201412898360284
-    },
-    {
-      "feature": "constructor_avg_practice_pos_at_track",
-      "mean_abs_shap": 0.060906724109267875
-    },
-    {
-      "feature": "totalStopTime",
-      "mean_abs_shap": 0.060034199744649276
-    },
-    {
-      "feature": "recent_vs_season",
-      "mean_abs_shap": 0.059268412058590944
-    },
-    {
-      "feature": "grid_position_percentile",
-      "mean_abs_shap": 0.058318636148236645
-    },
-    {
-      "feature": "driver_avg_grid_pos_at_track",
-      "mean_abs_shap": 0.057906914372183385
-    },
-    {
-      "feature": "recent_podium_streak",
-      "mean_abs_shap": 0.057493948226142705
+      "feature": "qual_vs_track_avg",
+      "mean_abs_shap": 0.0675820920106024
     },
     {
       "feature": "last_race_vs_track_avg",
-      "mean_abs_shap": 0.0570596934549277
+      "mean_abs_shap": 0.06371711695557453
     },
     {
-      "feature": "pit_lane_time_constant",
-      "mean_abs_shap": 0.05555921989232303
+      "feature": "best_sector3_sec",
+      "mean_abs_shap": 0.06348733501899996
     },
     {
-      "feature": "best_s3_sec",
-      "mean_abs_shap": 0.054875670185312586
+      "feature": "recent_form_x_qual",
+      "mean_abs_shap": 0.0632880985209718
     },
     {
-      "feature": "qualifying_position_vs_constructor_median_at_track",
-      "mean_abs_shap": 0.050922246603295244
+      "feature": "driver_avg_grid_pos_at_track",
+      "mean_abs_shap": 0.06309171840744097
     },
     {
-      "feature": "recent_form_median_5_races",
-      "mean_abs_shap": 0.050764546220749655
-    },
-    {
-      "feature": "CleanAirAvg_FP1",
-      "mean_abs_shap": 0.05050962976031004
-    },
-    {
-      "feature": "qual_lap_time_consistency",
-      "mean_abs_shap": 0.049342215645569336
-    },
-    {
-      "feature": "practice_vs_worst_at_track",
-      "mean_abs_shap": 0.04884721703729593
-    },
-    {
-      "feature": "pit_count_x_pit_delta",
-      "mean_abs_shap": 0.04842690363638102
-    },
-    {
-      "feature": "qualifying_position_percentile_vs_constructor",
-      "mean_abs_shap": 0.04819073132665361
-    },
-    {
-      "feature": "constructor_recent_form_5_races",
-      "mean_abs_shap": 0.04741927264444527
-    },
-    {
-      "feature": "sector3_std",
-      "mean_abs_shap": 0.04678338858373467
-    },
-    {
-      "feature": "driver_avg_num_stints",
-      "mean_abs_shap": 0.04635328379347918
-    },
-    {
-      "feature": "constructor_reliability_x_form",
-      "mean_abs_shap": 0.0449001459142892
-    },
-    {
-      "feature": "constructor_avg_practice_position",
-      "mean_abs_shap": 0.04475648259520531
-    },
-    {
-      "feature": "overtaking_success_top10",
-      "mean_abs_shap": 0.0440972981110215
-    },
-    {
-      "feature": "driver_constructor_avg_final_position",
-      "mean_abs_shap": 0.041763407582789715
+      "feature": "q1_pos",
+      "mean_abs_shap": 0.06246876254081723
     },
     {
       "feature": "delta_lap_5",
-      "mean_abs_shap": 0.04168763356748968
+      "mean_abs_shap": 0.057267059461958675
     },
     {
-      "feature": "practice_time_improvement_1T_2T",
-      "mean_abs_shap": 0.039925661007384726
+      "feature": "last_final_position_per_track_constructor",
+      "mean_abs_shap": 0.05690164410285651
     },
     {
-      "feature": "driver_avg_completion_pct",
-      "mean_abs_shap": 0.039466161300986936
+      "feature": "recent_podium_streak",
+      "mean_abs_shap": 0.056681413066014624
+    },
+    {
+      "feature": "practice_vs_worst_at_track",
+      "mean_abs_shap": 0.056160532718896816
+    },
+    {
+      "feature": "pit_lane_time_constant",
+      "mean_abs_shap": 0.05607791025501202
+    },
+    {
+      "feature": "teammate_practice_delta_at_track",
+      "mean_abs_shap": 0.055782075405865904
+    },
+    {
+      "feature": "pit_count_x_pit_delta",
+      "mean_abs_shap": 0.055727291542757344
+    },
+    {
+      "feature": "constructor_avg_practice_pos_at_track",
+      "mean_abs_shap": 0.054463376795500576
+    },
+    {
+      "feature": "Delta_FP3",
+      "mean_abs_shap": 0.053607959839538706
+    },
+    {
+      "feature": "q2_sec",
+      "mean_abs_shap": 0.05173213328616694
+    },
+    {
+      "feature": "grid_position_percentile",
+      "mean_abs_shap": 0.048501269563101246
+    },
+    {
+      "feature": "qualifying_position_vs_constructor_median_at_track",
+      "mean_abs_shap": 0.04831592991240323
     },
     {
       "feature": "q1_sec",
-      "mean_abs_shap": 0.03923249696542039
+      "mean_abs_shap": 0.04595751030743131
     },
     {
-      "feature": "driver_rank_x_years_active",
-      "mean_abs_shap": 0.038124562706961254
+      "feature": "driver_avg_num_stints",
+      "mean_abs_shap": 0.04536389600075776
     },
     {
-      "feature": "qualifying_lap_time_delta_to_constructor_best",
-      "mean_abs_shap": 0.03808991023660639
+      "feature": "CleanAirAvg_FP1",
+      "mean_abs_shap": 0.04493931209556758
     },
     {
-      "feature": "qual_gap_to_teammate",
-      "mean_abs_shap": 0.0379488250461407
-    },
-    {
-      "feature": "driver_positionsGained_5_races",
-      "mean_abs_shap": 0.037761337164416896
-    },
-    {
-      "feature": "pit_delta_x_driver_age",
-      "mean_abs_shap": 0.037542831556499
-    },
-    {
-      "feature": "driver_race_pace_std",
-      "mean_abs_shap": 0.03719887347854674
+      "feature": "recent_form_median_5_races",
+      "mean_abs_shap": 0.044520363299921185
     },
     {
       "feature": "qualifying_position_vs_constructor_recent_form",
-      "mean_abs_shap": 0.03663432492278516
+      "mean_abs_shap": 0.044351627656351714
     },
     {
-      "feature": "tire_management_score",
-      "mean_abs_shap": 0.03549505163058637
+      "feature": "totalStopTime",
+      "mean_abs_shap": 0.04344699932902588
     },
     {
-      "feature": "grid_penalty_x_constructor",
-      "mean_abs_shap": 0.03538718186859039
+      "feature": "best_s3_sec",
+      "mean_abs_shap": 0.043295398287847606
     },
     {
-      "feature": "teammate_qual_delta",
-      "mean_abs_shap": 0.03531955319941043
+      "feature": "q3_sec",
+      "mean_abs_shap": 0.042119182834867416
     },
     {
-      "feature": "finishing_position_std_constructor",
-      "mean_abs_shap": 0.03501386908981947
+      "feature": "qual_gap_to_teammate",
+      "mean_abs_shap": 0.04169222479881714
     },
     {
-      "feature": "constructor_form_ratio",
-      "mean_abs_shap": 0.03396123537868264
-    },
-    {
-      "feature": "driver_positionsGained_3_races",
-      "mean_abs_shap": 0.03253486359529201
-    },
-    {
-      "feature": "top_speed_x_turns",
-      "mean_abs_shap": 0.03225211856495592
-    },
-    {
-      "feature": "fp1Gap",
-      "mean_abs_shap": 0.032196209085243795
-    },
-    {
-      "feature": "recent_qualifying_improvement_trend",
-      "mean_abs_shap": 0.0317803121622652
-    },
-    {
-      "feature": "wet_skill_x_precip",
-      "mean_abs_shap": 0.031375147049129026
-    },
-    {
-      "feature": "sector1_std",
-      "mean_abs_shap": 0.03137345125526188
-    },
-    {
-      "feature": "constructor_qual_consistency_5r",
-      "mean_abs_shap": 0.0311297083666548
-    },
-    {
-      "feature": "qualifying_consistency_vs_constructor_historical",
-      "mean_abs_shap": 0.030529225595504927
-    },
-    {
-      "feature": "fp3Interval",
-      "mean_abs_shap": 0.030313330196472796
-    },
-    {
-      "feature": "constructor_dnf_rate_5_races",
-      "mean_abs_shap": 0.03029024239699352
-    },
-    {
-      "feature": "driverDNFAvg",
-      "mean_abs_shap": 0.02994651776067914
-    },
-    {
-      "feature": "grandPrixName_United States Grand Prix",
-      "mean_abs_shap": 0.02981263672595377
-    },
-    {
-      "feature": "qualPos_x_last_practicePos",
-      "mean_abs_shap": 0.02980174108985811
-    },
-    {
-      "feature": "qual_improvement_vs_teammate",
-      "mean_abs_shap": 0.029372713257395634
-    },
-    {
-      "feature": "fp1Interval",
-      "mean_abs_shap": 0.029342099547199907
-    },
-    {
-      "feature": "delta_lap_20_historical",
-      "mean_abs_shap": 0.029257540196739196
-    },
-    {
-      "feature": "overtaking_difficulty_index",
-      "mean_abs_shap": 0.028222247544489775
-    },
-    {
-      "feature": "constructor_recent_x_track_exp",
-      "mean_abs_shap": 0.028178480013459902
-    },
-    {
-      "feature": "driver_podium_rate_at_track",
-      "mean_abs_shap": 0.028160800918377978
-    },
-    {
-      "feature": "practice_lap_time_consistency_vs_field",
-      "mean_abs_shap": 0.027798648397833952
-    },
-    {
-      "feature": "total_qualifying_laps",
-      "mean_abs_shap": 0.027551976429670985
-    },
-    {
-      "feature": "qualifying_improvement_vs_constructor_historical",
-      "mean_abs_shap": 0.027485240913275626
-    },
-    {
-      "feature": "qual_vs_constructor_avg_at_track",
-      "mean_abs_shap": 0.026635316659323883
-    },
-    {
-      "feature": "constructor_practice_improvement_3r",
-      "mean_abs_shap": 0.026574049611669023
-    },
-    {
-      "feature": "grid_penalty_x_constructor_rank",
-      "mean_abs_shap": 0.026544941726699536
-    },
-    {
-      "feature": "tire_deg_x_track_deg",
-      "mean_abs_shap": 0.026373579053301448
-    },
-    {
-      "feature": "historical_avgLapPace",
-      "mean_abs_shap": 0.02624736810512843
-    },
-    {
-      "feature": "practice_qual_consistency_5r",
-      "mean_abs_shap": 0.026057756639271946
-    },
-    {
-      "feature": "qual_to_final_delta_3yr",
-      "mean_abs_shap": 0.026033674138411858
-    },
-    {
-      "feature": "recent_form_ratio",
-      "mean_abs_shap": 0.02571961696594953
-    },
-    {
-      "feature": "SpeedFL_mph",
-      "mean_abs_shap": 0.02567051614054948
-    },
-    {
-      "feature": "track_exp_x_qual",
-      "mean_abs_shap": 0.025466144992597372
-    },
-    {
-      "feature": "qual_vs_worst_at_track",
-      "mean_abs_shap": 0.025170071017742136
+      "feature": "practice_time_improvement_1T_2T",
+      "mean_abs_shap": 0.04007511265191715
     },
     {
       "feature": "constructorTotalFastestLaps",
-      "mean_abs_shap": 0.025019486669544108
+      "mean_abs_shap": 0.039863699146732684
     },
     {
-      "feature": "averageStopTime",
-      "mean_abs_shap": 0.024647994727268797
+      "feature": "overtaking_success_top10",
+      "mean_abs_shap": 0.039608624162711215
     },
     {
-      "feature": "avg_sector3_sec",
-      "mean_abs_shap": 0.024610153166949728
+      "feature": "practice_lap_time_consistency_vs_field",
+      "mean_abs_shap": 0.0392232316210866
     },
     {
-      "feature": "average_practice_x_driver_podiums",
-      "mean_abs_shap": 0.0243165803230368
+      "feature": "driver_constructor_avg_final_position",
+      "mean_abs_shap": 0.03917964894771572
     },
     {
-      "feature": "practice_time_improvement_2T_3T",
-      "mean_abs_shap": 0.024165318698878387
+      "feature": "constructor_reliability_x_form",
+      "mean_abs_shap": 0.0385994173808024
     },
     {
-      "feature": "qualifying_lap_time_consistency_vs_field",
-      "mean_abs_shap": 0.02383072808457074
+      "feature": "races_with_constructor",
+      "mean_abs_shap": 0.03849451189804819
     },
     {
-      "feature": "qualifying_position_vs_constructor_worst_at_track",
-      "mean_abs_shap": 0.023491300941258668
+      "feature": "qualifying_position_percentile_vs_constructor",
+      "mean_abs_shap": 0.03821020833104852
     },
     {
-      "feature": "pit_stop_delta",
-      "mean_abs_shap": 0.02338645245358347
+      "feature": "pit_delta_x_driver_age",
+      "mean_abs_shap": 0.03680983746964479
     },
     {
-      "feature": "grandPrixLaps",
-      "mean_abs_shap": 0.023334858988225488
+      "feature": "sector3_std",
+      "mean_abs_shap": 0.03650689482819292
     },
     {
-      "feature": "fp1_lap_time_delta_to_best",
-      "mean_abs_shap": 0.023068306890130015
+      "feature": "constructor_avg_practice_position",
+      "mean_abs_shap": 0.0346282744526863
     },
     {
-      "feature": "fp1PositionNumber",
-      "mean_abs_shap": 0.022708345116674897
+      "feature": "recent_qualifying_improvement_trend",
+      "mean_abs_shap": 0.03367967374017461
     },
     {
-      "feature": "SpeedI2_mph",
-      "mean_abs_shap": 0.02241479862332347
+      "feature": "qualifying_lap_time_delta_to_constructor_best",
+      "mean_abs_shap": 0.03357259664239823
     },
     {
-      "feature": "practice_consistency_vs_teammate",
-      "mean_abs_shap": 0.022105558899603795
+      "feature": "fp1Gap",
+      "mean_abs_shap": 0.032402542867511486
     },
     {
-      "feature": "pole_to_win_rate",
-      "mean_abs_shap": 0.020734169135615224
+      "feature": "top_speed_x_turns",
+      "mean_abs_shap": 0.03158142913095656
     },
     {
-      "feature": "practice_improvement_rate",
-      "mean_abs_shap": 0.020077383826300473
+      "feature": "tire_management_score",
+      "mean_abs_shap": 0.03123787744008003
     },
     {
-      "feature": "practice_position_vs_field_best_at_track",
-      "mean_abs_shap": 0.01972920327484609
+      "feature": "recent_form_ratio",
+      "mean_abs_shap": 0.03121883253399281
     },
     {
-      "feature": "driver_fuel_corrected_pace",
-      "mean_abs_shap": 0.01972221641689537
+      "feature": "teammate_qual_delta",
+      "mean_abs_shap": 0.030984931111615176
     },
     {
-      "feature": "driver_high_wind_qual_avg",
-      "mean_abs_shap": 0.019629365844838285
+      "feature": "fp1Interval",
+      "mean_abs_shap": 0.030943293091654757
     },
     {
-      "feature": "race_vs_qual_consistency",
-      "mean_abs_shap": 0.019380738901346905
+      "feature": "grid_penalty_x_constructor",
+      "mean_abs_shap": 0.0308044891120866
     },
     {
-      "feature": "best_qual_time",
-      "mean_abs_shap": 0.019345589641481687
+      "feature": "qualifying_consistency_vs_constructor_historical",
+      "mean_abs_shap": 0.030641993815824328
     },
     {
-      "feature": "driver_track_qual_avg",
-      "mean_abs_shap": 0.018800878532603364
+      "feature": "driver_avg_completion_pct",
+      "mean_abs_shap": 0.03046159304101023
     },
     {
-      "feature": "podium_potential",
-      "mean_abs_shap": 0.018675846184790134
+      "feature": "qualifying_improvement_vs_constructor_historical",
+      "mean_abs_shap": 0.0302322049717419
     },
     {
-      "feature": "DirtyAirAvg_FP1",
-      "mean_abs_shap": 0.0184899778455496
+      "feature": "recent_vs_season",
+      "mean_abs_shap": 0.029170514507591738
     },
     {
-      "feature": "practice_position_vs_constructor_best_at_track",
-      "mean_abs_shap": 0.018369111207313837
+      "feature": "driver_race_pace_std",
+      "mean_abs_shap": 0.028711423425748932
+    },
+    {
+      "feature": "fp3Interval",
+      "mean_abs_shap": 0.02867617823642209
+    },
+    {
+      "feature": "constructor_recent_form_5_races",
+      "mean_abs_shap": 0.028583935526013377
+    },
+    {
+      "feature": "qual_improvement_vs_teammate",
+      "mean_abs_shap": 0.028346013737469918
+    },
+    {
+      "feature": "driver_positionsGained_3_races",
+      "mean_abs_shap": 0.02807666531819856
+    },
+    {
+      "feature": "constructor_form_ratio",
+      "mean_abs_shap": 0.027692169356346136
     },
     {
       "feature": "track_tire_degradation",
-      "mean_abs_shap": 0.018345160317048404
+      "mean_abs_shap": 0.027575672590732535
     },
     {
-      "feature": "constructor_avg_qual_pos_at_track",
-      "mean_abs_shap": 0.01780846581161021
+      "feature": "overtaking_difficulty_index",
+      "mean_abs_shap": 0.027539340633153917
+    },
+    {
+      "feature": "sector1_std",
+      "mean_abs_shap": 0.02717630343586206
+    },
+    {
+      "feature": "delta_lap_20_historical",
+      "mean_abs_shap": 0.027017258245591105
+    },
+    {
+      "feature": "qual_vs_worst_at_track",
+      "mean_abs_shap": 0.026707721501588802
+    },
+    {
+      "feature": "averageStopTime",
+      "mean_abs_shap": 0.02648924556821589
+    },
+    {
+      "feature": "grandPrixLaps",
+      "mean_abs_shap": 0.02620932343639435
+    },
+    {
+      "feature": "historical_avgLapPace",
+      "mean_abs_shap": 0.026110980084165902
+    },
+    {
+      "feature": "practice_time_improvement_2T_3T",
+      "mean_abs_shap": 0.02515114093590527
+    },
+    {
+      "feature": "driver_positionsGained_5_races",
+      "mean_abs_shap": 0.02511476521156733
+    },
+    {
+      "feature": "driver_podium_rate_at_track",
+      "mean_abs_shap": 0.024945950594916902
+    },
+    {
+      "feature": "driver_fuel_corrected_pace",
+      "mean_abs_shap": 0.02492812083326281
+    },
+    {
+      "feature": "tire_deg_x_track_deg",
+      "mean_abs_shap": 0.02432435477646065
     },
     {
       "feature": "constructor_recent_form_3_races",
-      "mean_abs_shap": 0.017698563304543447
+      "mean_abs_shap": 0.024099423831701314
     },
     {
-      "feature": "practice_position_improvement_1P_2P",
-      "mean_abs_shap": 0.017284345719590793
+      "feature": "driver_high_wind_qual_avg",
+      "mean_abs_shap": 0.02409102445095782
     },
     {
-      "feature": "qual_x_constructor_wins",
-      "mean_abs_shap": 0.017024440741352745
+      "feature": "best_qual_time",
+      "mean_abs_shap": 0.023691975329793048
     },
     {
-      "feature": "qual_improvement_vs_field_avg",
-      "mean_abs_shap": 0.01693038992658257
+      "feature": "driverDNFAvg",
+      "mean_abs_shap": 0.023637650824245057
     },
     {
-      "feature": "practice_lap_time_consistency",
-      "mean_abs_shap": 0.016841167557239568
+      "feature": "total_qualifying_laps",
+      "mean_abs_shap": 0.023266684082150442
     },
     {
-      "feature": "best_s1_sec",
-      "mean_abs_shap": 0.01677832532301545
+      "feature": "qualPos_x_last_practicePos",
+      "mean_abs_shap": 0.02290710251638671
     },
     {
-      "feature": "driver_starting_position_5_races",
-      "mean_abs_shap": 0.016708987132459847
+      "feature": "avg_sector3_sec",
+      "mean_abs_shap": 0.022787582832761107
+    },
+    {
+      "feature": "constructor_dnf_rate_5_races",
+      "mean_abs_shap": 0.02231873351205141
+    },
+    {
+      "feature": "constructor_recent_x_track_exp",
+      "mean_abs_shap": 0.021897253062203487
+    },
+    {
+      "feature": "constructor_qual_consistency_5r",
+      "mean_abs_shap": 0.021747502809762988
+    },
+    {
+      "feature": "SpeedFL_mph",
+      "mean_abs_shap": 0.021703135977685438
     },
     {
       "feature": "practice_x_safetycar",
-      "mean_abs_shap": 0.016622331899404538
+      "mean_abs_shap": 0.020728215128183392
     },
     {
-      "feature": "race_pace_consistency",
-      "mean_abs_shap": 0.015901054617017518
+      "feature": "qual_lap_time_consistency",
+      "mean_abs_shap": 0.020646379610989238
     },
     {
-      "feature": "constructor_points_x_grid",
-      "mean_abs_shap": 0.015773287495598233
+      "feature": "fp1_lap_time_delta_to_best",
+      "mean_abs_shap": 0.020316786271333723
     },
     {
-      "feature": "overtake_potential_3yr",
-      "mean_abs_shap": 0.015373956836014967
+      "feature": "fp1PositionNumber",
+      "mean_abs_shap": 0.01997173439860348
     },
     {
-      "feature": "overtake_potential_5yr",
-      "mean_abs_shap": 0.01525888688005507
-    },
-    {
-      "feature": "wet_race_vs_quali_delta",
-      "mean_abs_shap": 0.015172417916613674
-    },
-    {
-      "feature": "practice_position_vs_teammate_historical",
-      "mean_abs_shap": 0.015163809532672134
-    },
-    {
-      "feature": "practice_time_improvement_time_time",
-      "mean_abs_shap": 0.015158018849045043
-    },
-    {
-      "feature": "practice_position_vs_constructor_recent_form",
-      "mean_abs_shap": 0.015085301618324599
-    },
-    {
-      "feature": "track_fp1_fp3_improvement",
-      "mean_abs_shap": 0.01500376724638041
-    },
-    {
-      "feature": "avg_sector1_sec",
-      "mean_abs_shap": 0.01496620056796818
-    },
-    {
-      "feature": "courseLength",
-      "mean_abs_shap": 0.014925223842263233
-    },
-    {
-      "feature": "lastFPPositionNumber",
-      "mean_abs_shap": 0.014878843344328903
-    },
-    {
-      "feature": "fp2Interval",
-      "mean_abs_shap": 0.014713337390869871
-    },
-    {
-      "feature": "driver_avg_practice_pos_at_track",
-      "mean_abs_shap": 0.014636966215446618
+      "feature": "DirtyAirAvg_FP1",
+      "mean_abs_shap": 0.019919469098001755
     },
     {
       "feature": "qual_to_final_delta_5yr",
-      "mean_abs_shap": 0.014380116856098189
+      "mean_abs_shap": 0.019901350026112062
     },
     {
-      "feature": "fp1_lap_delta_vs_best",
-      "mean_abs_shap": 0.014214110837131689
-    },
-    {
-      "feature": "delta_lap_15",
-      "mean_abs_shap": 0.01418493798375132
-    },
-    {
-      "feature": "best_s2_sec",
-      "mean_abs_shap": 0.014170045681297783
-    },
-    {
-      "feature": "fp3Gap",
-      "mean_abs_shap": 0.013679949629306808
-    },
-    {
-      "feature": "practice_lap_time_delta_to_constructor_best",
-      "mean_abs_shap": 0.013248352279514075
-    },
-    {
-      "feature": "qualifying_position_vs_field_worst_at_track",
-      "mean_abs_shap": 0.012942898602783687
-    },
-    {
-      "feature": "practice_std_x_qual",
-      "mean_abs_shap": 0.012909588888566949
-    },
-    {
-      "feature": "SpeedST_mph",
-      "mean_abs_shap": 0.012906021443009367
-    },
-    {
-      "feature": "resultsStartingGridPositionNumber",
-      "mean_abs_shap": 0.012783721444755768
-    },
-    {
-      "feature": "tire_mgmt_x_turns",
-      "mean_abs_shap": 0.012323765259981124
-    },
-    {
-      "feature": "top_speed_rank",
-      "mean_abs_shap": 0.012140415906906095
-    },
-    {
-      "feature": "driver_podium_rate_3y",
-      "mean_abs_shap": 0.011704902244545479
-    },
-    {
-      "feature": "driver_avg_tire_degradation",
-      "mean_abs_shap": 0.011703686401247956
-    },
-    {
-      "feature": "dnf_rate_x_practice_std",
-      "mean_abs_shap": 0.0115753878384829
-    },
-    {
-      "feature": "resultsDriverName_Franco Colapinto",
-      "mean_abs_shap": 0.011235346265509736
-    },
-    {
-      "feature": "qualifying_position_vs_field_recent_form",
-      "mean_abs_shap": 0.011126618526875971
-    },
-    {
-      "feature": "driver_teammate_practice_gap_3r",
-      "mean_abs_shap": 0.010801345616951601
-    },
-    {
-      "feature": "track_experience",
-      "mean_abs_shap": 0.010798001332953538
-    },
-    {
-      "feature": "grandPrixName_Qatar Grand Prix",
-      "mean_abs_shap": 0.010760980173200475
-    },
-    {
-      "feature": "bestQualifyingTime",
-      "mean_abs_shap": 0.010213536205142768
-    },
-    {
-      "feature": "constructor_dnf_rate_3_races",
-      "mean_abs_shap": 0.010199781705066519
-    },
-    {
-      "feature": "altitude_m",
-      "mean_abs_shap": 0.010109604072570822
-    },
-    {
-      "feature": "historical_race_pace_vs_median",
-      "mean_abs_shap": 0.010063881455734365
-    },
-    {
-      "feature": "driver_qual_improvement_3r",
-      "mean_abs_shap": 0.010060427622497082
-    },
-    {
-      "feature": "avg_positions_gained_5r",
-      "mean_abs_shap": 0.009990490931458816
-    },
-    {
-      "feature": "weather_pattern_analysis_by_location",
-      "mean_abs_shap": 0.009885951968282423
-    },
-    {
-      "feature": "constructor_qual_improvement_3r",
-      "mean_abs_shap": 0.009849344506487228
-    },
-    {
-      "feature": "track_familiarity",
-      "mean_abs_shap": 0.009687565773539247
-    },
-    {
-      "feature": "driver_performance_at_circuit_type",
-      "mean_abs_shap": 0.009618949638307105
-    },
-    {
-      "feature": "avg_sector2_sec",
-      "mean_abs_shap": 0.009418264204822483
-    },
-    {
-      "feature": "Delta_FP2",
-      "mean_abs_shap": 0.009385946223884839
-    },
-    {
-      "feature": "practice_improvement_vs_field",
-      "mean_abs_shap": 0.009270858696103071
-    },
-    {
-      "feature": "driver_constructor_avg_qual_position",
-      "mean_abs_shap": 0.009166423551738263
-    },
-    {
-      "feature": "practice_to_qualifying_delta_vs_constructor_historical",
-      "mean_abs_shap": 0.009091466999053952
+      "feature": "constructor_practice_improvement_3r",
+      "mean_abs_shap": 0.01979109565764665
     },
     {
       "feature": "practice_gap_to_teammate",
-      "mean_abs_shap": 0.009018370211124402
+      "mean_abs_shap": 0.019461366406083078
     },
     {
-      "feature": "fp2PositionNumber",
-      "mean_abs_shap": 0.008890974566340446
+      "feature": "pole_to_win_rate",
+      "mean_abs_shap": 0.01941090270392599
+    },
+    {
+      "feature": "driver_rank_x_years_active",
+      "mean_abs_shap": 0.01934904364589598
+    },
+    {
+      "feature": "practice_qual_consistency_5r",
+      "mean_abs_shap": 0.019246464900672427
+    },
+    {
+      "feature": "driver_track_qual_avg",
+      "mean_abs_shap": 0.019148675132170338
+    },
+    {
+      "feature": "qual_to_final_delta_3yr",
+      "mean_abs_shap": 0.019148473385721423
+    },
+    {
+      "feature": "qualifying_position_vs_field_worst_at_track",
+      "mean_abs_shap": 0.01904054958224297
+    },
+    {
+      "feature": "practice_position_vs_field_best_at_track",
+      "mean_abs_shap": 0.018988977398630248
+    },
+    {
+      "feature": "wet_race_vs_quali_delta",
+      "mean_abs_shap": 0.018819677793607152
+    },
+    {
+      "feature": "practice_consistency_vs_teammate",
+      "mean_abs_shap": 0.01875978848002856
+    },
+    {
+      "feature": "podium_potential",
+      "mean_abs_shap": 0.018623868542909604
+    },
+    {
+      "feature": "Delta_FP2",
+      "mean_abs_shap": 0.01815733770951627
+    },
+    {
+      "feature": "best_s2_sec",
+      "mean_abs_shap": 0.017988358688168237
     },
     {
       "feature": "practice_to_qualifying_delta",
-      "mean_abs_shap": 0.00882052792012692
-    },
-    {
-      "feature": "driver_starting_position_3_races",
-      "mean_abs_shap": 0.008603817474842079
-    },
-    {
-      "feature": "delta_lap_10_historical",
-      "mean_abs_shap": 0.008542680537700596
-    },
-    {
-      "feature": "sector2_std",
-      "mean_abs_shap": 0.008437132479250457
-    },
-    {
-      "feature": "driver_practice_improvement_3r",
-      "mean_abs_shap": 0.00839729584120213
-    },
-    {
-      "feature": "q2_pos",
-      "mean_abs_shap": 0.008299673080444332
-    },
-    {
-      "feature": "recent_form_3_races",
-      "mean_abs_shap": 0.007994887896627157
-    },
-    {
-      "feature": "best_sector2_sec",
-      "mean_abs_shap": 0.0077757307259366144
-    },
-    {
-      "feature": "driverDNFCount",
-      "mean_abs_shap": 0.007723470307886582
-    },
-    {
-      "feature": "practice_improvement",
-      "mean_abs_shap": 0.007591048249602298
-    },
-    {
-      "feature": "grandPrixName_Spanish Grand Prix",
-      "mean_abs_shap": 0.007547179204225518
-    },
-    {
-      "feature": "driverAge",
-      "mean_abs_shap": 0.0075103510960936514
-    },
-    {
-      "feature": "qualifying_position_percentile",
-      "mean_abs_shap": 0.007451811125874501
-    },
-    {
-      "feature": "driverTotalRaceEntries",
-      "mean_abs_shap": 0.007425320780277245
-    },
-    {
-      "feature": "driver_rank_x_constructor_rank",
-      "mean_abs_shap": 0.007419753166288174
-    },
-    {
-      "feature": "practice_improvement_x_qual",
-      "mean_abs_shap": 0.007343809691071555
-    },
-    {
-      "feature": "grandPrixName_Barcelona-Catalunya Grand Prix",
-      "mean_abs_shap": 0.007013317308947447
-    },
-    {
-      "feature": "practice_consistency_vs_constructor_historical",
-      "mean_abs_shap": 0.007001612937450437
-    },
-    {
-      "feature": "teammate_practice_delta",
-      "mean_abs_shap": 0.006864900079369508
-    },
-    {
-      "feature": "delta_lap_10",
-      "mean_abs_shap": 0.006766294315457362
-    },
-    {
-      "feature": "practice_to_qual_improvement_rate",
-      "mean_abs_shap": 0.006676391482353174
-    },
-    {
-      "feature": "driver_wet_qual_avg",
-      "mean_abs_shap": 0.006458356680721074
-    },
-    {
-      "feature": "practice_position_vs_field_recent_form",
-      "mean_abs_shap": 0.006042995567061033
-    },
-    {
-      "feature": "total_experience",
-      "mean_abs_shap": 0.0059625671424903
-    },
-    {
-      "feature": "Delta_FP1",
-      "mean_abs_shap": 0.00586197191327811
-    },
-    {
-      "feature": "resultsQualificationPositionNumber",
-      "mean_abs_shap": 0.005682020580768591
-    },
-    {
-      "feature": "practice_improvement_vs_constructor_historical",
-      "mean_abs_shap": 0.005422503247484547
-    },
-    {
-      "feature": "delta_lap_2_historical",
-      "mean_abs_shap": 0.005412200117483793
-    },
-    {
-      "feature": "SpeedI1_mph",
-      "mean_abs_shap": 0.005374663197994234
-    },
-    {
-      "feature": "power_to_corner_ratio",
-      "mean_abs_shap": 0.005246562612056752
-    },
-    {
-      "feature": "constructorName_Renault",
-      "mean_abs_shap": 0.005200989699363718
-    },
-    {
-      "feature": "practice_conversion_x_grid",
-      "mean_abs_shap": 0.005199421299528328
-    },
-    {
-      "feature": "practice_position_vs_constructor_median_at_track",
-      "mean_abs_shap": 0.005061684063076939
-    },
-    {
-      "feature": "driver_high_humidity_practice_avg",
-      "mean_abs_shap": 0.004961022976040863
-    },
-    {
-      "feature": "practice_improvement_vs_teammate",
-      "mean_abs_shap": 0.004854190663248291
-    },
-    {
-      "feature": "engineManufacturerId_honda",
-      "mean_abs_shap": 0.00485148469507697
-    },
-    {
-      "feature": "practice_position_improvement_1P_3P",
-      "mean_abs_shap": 0.004649480539560322
-    },
-    {
-      "feature": "qualifying_position_vs_race_pace_delta_by_track",
-      "mean_abs_shap": 0.004610350406169856
-    },
-    {
-      "feature": "positions_gained_first_lap_pct",
-      "mean_abs_shap": 0.004567376694083232
-    },
-    {
-      "feature": "practice_position_vs_constructor_worst_at_track",
-      "mean_abs_shap": 0.0043468036770820785
-    },
-    {
-      "feature": "lap_time_std",
-      "mean_abs_shap": 0.004341740067303189
-    },
-    {
-      "feature": "averagePracticePosition",
-      "mean_abs_shap": 0.004230288094282163
-    },
-    {
-      "feature": "q3_pos",
-      "mean_abs_shap": 0.004161269848048634
-    },
-    {
-      "feature": "constructorName_AlphaTauri",
-      "mean_abs_shap": 0.003842438125610327
-    },
-    {
-      "feature": "practice_vs_best_at_track",
-      "mean_abs_shap": 0.0037853255260735593
-    },
-    {
-      "feature": "driverFastestPracticeLap_sec",
-      "mean_abs_shap": 0.0037100081503391147
-    },
-    {
-      "feature": "qual_vs_constructor_avg",
-      "mean_abs_shap": 0.003583676016330711
-    },
-    {
-      "feature": "recent_dnf_rate_3_races",
-      "mean_abs_shap": 0.0032668792068958254
-    },
-    {
-      "feature": "grid_x_constructor_rank",
-      "mean_abs_shap": 0.003045591843128192
-    },
-    {
-      "feature": "constructor_practice_improvement_rate",
-      "mean_abs_shap": 0.0029819734275341146
-    },
-    {
-      "feature": "grandPrixName_Hungarian Grand Prix",
-      "mean_abs_shap": 0.0028715549223125
-    },
-    {
-      "feature": "driver_teammate_qual_gap_3r",
-      "mean_abs_shap": 0.0028373507186770473
-    },
-    {
-      "feature": "theoretical_gap",
-      "mean_abs_shap": 0.0028320692539214763
+      "mean_abs_shap": 0.0178902323260903
     },
     {
       "feature": "fp3_vs_constructor_avg",
-      "mean_abs_shap": 0.002740340575575815
+      "mean_abs_shap": 0.017878077813982943
     },
     {
-      "feature": "delta_lap_15_historical",
-      "mean_abs_shap": 0.0026525992199778574
+      "feature": "practice_time_improvement_time_time",
+      "mean_abs_shap": 0.01781542153814807
     },
     {
-      "feature": "constructorName_Racing Bulls",
-      "mean_abs_shap": 0.0022155069563537856
+      "feature": "race_vs_qual_consistency",
+      "mean_abs_shap": 0.017645106353610742
     },
     {
-      "feature": "best_sector1_sec",
-      "mean_abs_shap": 0.002143556845188147
+      "feature": "track_fp1_fp3_improvement",
+      "mean_abs_shap": 0.01733608927475287
     },
     {
-      "feature": "driver_high_humidity_qual_avg",
-      "mean_abs_shap": 0.0020724166184663715
+      "feature": "fp1_lap_delta_vs_best",
+      "mean_abs_shap": 0.01727216676045207
     },
     {
-      "feature": "DirtyAirAvg_FP2",
-      "mean_abs_shap": 0.0019398235082626137
+      "feature": "driver_qual_improvement_3r",
+      "mean_abs_shap": 0.017027215890306993
     },
     {
-      "feature": "constructorName_Force India",
-      "mean_abs_shap": 0.0018623598277568787
+      "feature": "bestQualifyingTime",
+      "mean_abs_shap": 0.01669412094205621
     },
     {
-      "feature": "constructorTotalPodiumRaces",
-      "mean_abs_shap": 0.001854083597660061
+      "feature": "practice_position_vs_constructor_recent_form",
+      "mean_abs_shap": 0.016258128954656424
     },
     {
-      "feature": "best_theory_lap_sec",
-      "mean_abs_shap": 0.001637104018032554
+      "feature": "practice_to_qualifying_delta_vs_constructor_historical",
+      "mean_abs_shap": 0.016208822450321167
     },
     {
-      "feature": "points_leader_gap",
-      "mean_abs_shap": 0.0016005973398685548
+      "feature": "qualifying_position_vs_field_recent_form",
+      "mean_abs_shap": 0.016191566627100064
     },
     {
-      "feature": "fp3PositionNumber",
-      "mean_abs_shap": 0.0012524463176727264
+      "feature": "practice_lap_time_consistency",
+      "mean_abs_shap": 0.016154962001740884
     },
     {
-      "feature": "resultsDriverName_Oliver Bearman",
-      "mean_abs_shap": 0.0011362414479255635
+      "feature": "constructor_avg_qual_pos_at_track",
+      "mean_abs_shap": 0.015983938580751388
     },
     {
-      "feature": "yearsActive",
-      "mean_abs_shap": 0.0009120791316032428
+      "feature": "tire_mgmt_x_turns",
+      "mean_abs_shap": 0.015699255506321813
     },
     {
-      "feature": "driver_dnf_rate_5_races",
-      "mean_abs_shap": 0.0008351641416549583
+      "feature": "practice_improvement_rate",
+      "mean_abs_shap": 0.015682407729327757
     },
     {
-      "feature": "turns",
-      "mean_abs_shap": 0.0004991911411285433
+      "feature": "overtake_potential_5yr",
+      "mean_abs_shap": 0.0155644086601213
     },
     {
-      "feature": "constructorName_Aston Martin",
-      "mean_abs_shap": 0.0004821834564208993
+      "feature": "track_exp_x_qual",
+      "mean_abs_shap": 0.015314314944925696
     },
     {
-      "feature": "delta_lap_2",
-      "mean_abs_shap": 0.0003172785520553556
+      "feature": "SpeedI2_mph",
+      "mean_abs_shap": 0.01517461456209424
     },
     {
-      "feature": "practice_position_improvement_2P_3P",
-      "mean_abs_shap": 0.0003040126800537113
+      "feature": "fp3Gap",
+      "mean_abs_shap": 0.014946333512663869
     },
     {
-      "feature": "driver_soft_tendency",
-      "mean_abs_shap": 0.0002677063465118401
+      "feature": "practice_lap_time_delta_to_constructor_best",
+      "mean_abs_shap": 0.014819793263077745
     },
     {
-      "feature": "air_density_index",
-      "mean_abs_shap": 0.0002664924502372701
+      "feature": "qual_vs_constructor_avg_at_track",
+      "mean_abs_shap": 0.014671183153335012
     },
     {
-      "feature": "resultsDriverName_Daniel Ricciardo",
-      "mean_abs_shap": 0.0002632784008979794
+      "feature": "driver_performance_at_circuit_type",
+      "mean_abs_shap": 0.014585199746489514
     },
     {
-      "feature": "street_experience",
-      "mean_abs_shap": 0.0002609391212463374
+      "feature": "courseLength",
+      "mean_abs_shap": 0.014525409778952593
     },
     {
-      "feature": "delta_lap_5_historical",
-      "mean_abs_shap": 0.00021834349632262828
+      "feature": "constructor_points_x_grid",
+      "mean_abs_shap": 0.014291852303221893
     },
     {
-      "feature": "grandPrixName_Styrian Grand Prix",
-      "mean_abs_shap": 0.00020827287435531971
+      "feature": "practice_position_vs_constructor_worst_at_track",
+      "mean_abs_shap": 0.014285217808187005
     },
     {
-      "feature": "constructorTotalRaceEntries",
-      "mean_abs_shap": 0.00015032665729522776
+      "feature": "qualifying_position_vs_constructor_worst_at_track",
+      "mean_abs_shap": 0.014253373996540896
+    },
+    {
+      "feature": "fp2PositionNumber",
+      "mean_abs_shap": 0.013871043898910322
+    },
+    {
+      "feature": "fp2Interval",
+      "mean_abs_shap": 0.013531447917968039
+    },
+    {
+      "feature": "average_practice_x_driver_podiums",
+      "mean_abs_shap": 0.013141299867629973
+    },
+    {
+      "feature": "wet_skill_x_precip",
+      "mean_abs_shap": 0.013067699629068355
+    },
+    {
+      "feature": "practice_std_x_qual",
+      "mean_abs_shap": 0.012997193642705676
+    },
+    {
+      "feature": "race_pace_consistency",
+      "mean_abs_shap": 0.012954263352602675
+    },
+    {
+      "feature": "practice_conversion_x_grid",
+      "mean_abs_shap": 0.012909775327146038
+    },
+    {
+      "feature": "top_speed_rank",
+      "mean_abs_shap": 0.012808240542956642
+    },
+    {
+      "feature": "driver_podium_rate_3y",
+      "mean_abs_shap": 0.01274109167754654
+    },
+    {
+      "feature": "lastFPPositionNumber",
+      "mean_abs_shap": 0.012440191549062708
+    },
+    {
+      "feature": "qual_vs_best_at_track",
+      "mean_abs_shap": 0.01208567109107973
+    },
+    {
+      "feature": "delta_lap_15",
+      "mean_abs_shap": 0.0117214640964288
+    },
+    {
+      "feature": "driver_rank_x_constructor_rank",
+      "mean_abs_shap": 0.011634354127943477
+    },
+    {
+      "feature": "overtake_potential_3yr",
+      "mean_abs_shap": 0.011505993045493983
+    },
+    {
+      "feature": "driver_avg_practice_pos_at_track",
+      "mean_abs_shap": 0.011193114262819269
+    },
+    {
+      "feature": "grandPrixName_United States Grand Prix",
+      "mean_abs_shap": 0.010977192460373021
+    },
+    {
+      "feature": "driver_teammate_practice_gap_3r",
+      "mean_abs_shap": 0.010975032109022185
+    },
+    {
+      "feature": "avg_sector1_sec",
+      "mean_abs_shap": 0.010883443033695248
+    },
+    {
+      "feature": "practice_to_qual_improvement_rate",
+      "mean_abs_shap": 0.010742909245192942
+    },
+    {
+      "feature": "delta_lap_10_historical",
+      "mean_abs_shap": 0.010688920435309399
+    },
+    {
+      "feature": "historical_race_pace_vs_median",
+      "mean_abs_shap": 0.010508383132796714
+    },
+    {
+      "feature": "driver_avg_tire_degradation",
+      "mean_abs_shap": 0.010392977539449944
+    },
+    {
+      "feature": "practice_position_vs_teammate_historical",
+      "mean_abs_shap": 0.010352257341146497
+    },
+    {
+      "feature": "qualifying_lap_time_consistency_vs_field",
+      "mean_abs_shap": 0.010343948316574153
+    },
+    {
+      "feature": "qual_x_constructor_wins",
+      "mean_abs_shap": 0.0101955937645398
+    },
+    {
+      "feature": "driver_starting_position_5_races",
+      "mean_abs_shap": 0.010176056173443793
+    },
+    {
+      "feature": "track_familiarity",
+      "mean_abs_shap": 0.010161530879139935
+    },
+    {
+      "feature": "driverDNFCount",
+      "mean_abs_shap": 0.009990780913829787
+    },
+    {
+      "feature": "sector2_std",
+      "mean_abs_shap": 0.009895166607946164
+    },
+    {
+      "feature": "altitude_m",
+      "mean_abs_shap": 0.009865085512399653
+    },
+    {
+      "feature": "avg_sector2_sec",
+      "mean_abs_shap": 0.009776699292287227
     },
     {
       "feature": "CleanAirAvg_FP3",
-      "mean_abs_shap": 0.0001273593187332178
+      "mean_abs_shap": 0.009766344377398475
+    },
+    {
+      "feature": "qualifying_position_percentile",
+      "mean_abs_shap": 0.009314763963222485
+    },
+    {
+      "feature": "pit_stop_delta",
+      "mean_abs_shap": 0.00897991482615474
+    },
+    {
+      "feature": "delta_lap_15_historical",
+      "mean_abs_shap": 0.008829884126782407
+    },
+    {
+      "feature": "best_s1_sec",
+      "mean_abs_shap": 0.008748493007454103
+    },
+    {
+      "feature": "teammate_practice_delta",
+      "mean_abs_shap": 0.008675924867391566
+    },
+    {
+      "feature": "SpeedST_mph",
+      "mean_abs_shap": 0.008562549501657513
+    },
+    {
+      "feature": "driverAge",
+      "mean_abs_shap": 0.008451483082515164
+    },
+    {
+      "feature": "practice_position_improvement_1P_2P",
+      "mean_abs_shap": 0.008230115273594846
+    },
+    {
+      "feature": "driver_constructor_avg_qual_position",
+      "mean_abs_shap": 0.00799601949453352
+    },
+    {
+      "feature": "finishing_position_std_constructor",
+      "mean_abs_shap": 0.007925562494993208
+    },
+    {
+      "feature": "driver_practice_improvement_3r",
+      "mean_abs_shap": 0.0076322210612240985
+    },
+    {
+      "feature": "best_sector2_sec",
+      "mean_abs_shap": 0.007426307369023565
+    },
+    {
+      "feature": "engineManufacturerId_honda",
+      "mean_abs_shap": 0.007392730011418408
+    },
+    {
+      "feature": "qual_improvement_vs_field_avg",
+      "mean_abs_shap": 0.007375684539973782
+    },
+    {
+      "feature": "positions_gained_first_lap_pct",
+      "mean_abs_shap": 0.007362618087232098
+    },
+    {
+      "feature": "driver_high_humidity_qual_avg",
+      "mean_abs_shap": 0.007026786822080601
+    },
+    {
+      "feature": "track_experience",
+      "mean_abs_shap": 0.007019944694638292
+    },
+    {
+      "feature": "DirtyAirAvg_FP2",
+      "mean_abs_shap": 0.0069689954340457876
+    },
+    {
+      "feature": "Delta_FP1",
+      "mean_abs_shap": 0.006947817376255998
+    },
+    {
+      "feature": "driver_dnf_rate_5_races",
+      "mean_abs_shap": 0.006605539464950569
+    },
+    {
+      "feature": "constructor_qual_improvement_3r",
+      "mean_abs_shap": 0.006595254284329681
+    },
+    {
+      "feature": "constructor_dnf_rate_3_races",
+      "mean_abs_shap": 0.006491582807898532
+    },
+    {
+      "feature": "driver_starting_position_3_races",
+      "mean_abs_shap": 0.006450323423743245
+    },
+    {
+      "feature": "practice_position_vs_constructor_median_at_track",
+      "mean_abs_shap": 0.006361539448797673
+    },
+    {
+      "feature": "grid_penalty_x_constructor_rank",
+      "mean_abs_shap": 0.006229965101182506
+    },
+    {
+      "feature": "constructorName_Racing Bulls",
+      "mean_abs_shap": 0.0061750244647264165
+    },
+    {
+      "feature": "driver_high_humidity_practice_avg",
+      "mean_abs_shap": 0.006164447164535566
+    },
+    {
+      "feature": "driver_wet_qual_avg",
+      "mean_abs_shap": 0.006097419571876499
+    },
+    {
+      "feature": "practice_consistency_vs_constructor_historical",
+      "mean_abs_shap": 0.005891628924012155
+    },
+    {
+      "feature": "practice_position_vs_constructor_best_at_track",
+      "mean_abs_shap": 0.005891116201900864
+    },
+    {
+      "feature": "driverFastestPracticeLap_sec",
+      "mean_abs_shap": 0.005752002692222584
+    },
+    {
+      "feature": "driverTotalRaceEntries",
+      "mean_abs_shap": 0.005650316011905652
+    },
+    {
+      "feature": "qual_vs_constructor_avg",
+      "mean_abs_shap": 0.005618280392885197
+    },
+    {
+      "feature": "q3_pos",
+      "mean_abs_shap": 0.005607881194353119
+    },
+    {
+      "feature": "weather_pattern_analysis_by_location",
+      "mean_abs_shap": 0.00559680096860975
+    },
+    {
+      "feature": "avg_positions_gained_5r",
+      "mean_abs_shap": 0.00548293800503017
+    },
+    {
+      "feature": "grandPrixName_Hungarian Grand Prix",
+      "mean_abs_shap": 0.005368387687206277
+    },
+    {
+      "feature": "practice_improvement",
+      "mean_abs_shap": 0.005259508039988533
+    },
+    {
+      "feature": "practice_improvement_vs_teammate",
+      "mean_abs_shap": 0.005229674255661688
+    },
+    {
+      "feature": "q2_pos",
+      "mean_abs_shap": 0.004885645815730105
+    },
+    {
+      "feature": "constructorName_Renault",
+      "mean_abs_shap": 0.004747772487998011
+    },
+    {
+      "feature": "practice_position_improvement_1P_3P",
+      "mean_abs_shap": 0.004578960411250585
+    },
+    {
+      "feature": "resultsStartingGridPositionNumber",
+      "mean_abs_shap": 0.0044881205558776685
+    },
+    {
+      "feature": "resultsDriverName_Daniel Ricciardo",
+      "mean_abs_shap": 0.00440991238355637
+    },
+    {
+      "feature": "grid_x_constructor_rank",
+      "mean_abs_shap": 0.004279544197767986
+    },
+    {
+      "feature": "total_experience",
+      "mean_abs_shap": 0.003715894979238526
+    },
+    {
+      "feature": "constructorName_AlphaTauri",
+      "mean_abs_shap": 0.0035460320234298364
+    },
+    {
+      "feature": "resultsQualificationPositionNumber",
+      "mean_abs_shap": 0.0034534309625625734
+    },
+    {
+      "feature": "resultsDriverName_Franco Colapinto",
+      "mean_abs_shap": 0.0034343885421752973
+    },
+    {
+      "feature": "lap_time_std",
+      "mean_abs_shap": 0.0033700256138108537
+    },
+    {
+      "feature": "best_sector1_sec",
+      "mean_abs_shap": 0.0032142085991799818
+    },
+    {
+      "feature": "dnf_rate_x_practice_std",
+      "mean_abs_shap": 0.003161214292049437
+    },
+    {
+      "feature": "grandPrixName_Spanish Grand Prix",
+      "mean_abs_shap": 0.0031054583288729243
+    },
+    {
+      "feature": "practice_improvement_x_qual",
+      "mean_abs_shap": 0.003073552797734734
+    },
+    {
+      "feature": "practice_improvement_vs_constructor_historical",
+      "mean_abs_shap": 0.0030513261556625437
+    },
+    {
+      "feature": "grandPrixName_Barcelona-Catalunya Grand Prix",
+      "mean_abs_shap": 0.002943765187263485
+    },
+    {
+      "feature": "constructorName_Force India",
+      "mean_abs_shap": 0.0028562005519866974
+    },
+    {
+      "feature": "qualifying_position_vs_race_pace_delta_by_track",
+      "mean_abs_shap": 0.002751914887875325
+    },
+    {
+      "feature": "practice_position_vs_field_recent_form",
+      "mean_abs_shap": 0.002706184211373327
+    },
+    {
+      "feature": "grandPrixName_German Grand Prix",
+      "mean_abs_shap": 0.0025964352256618107
+    },
+    {
+      "feature": "best_theory_lap_sec",
+      "mean_abs_shap": 0.002225362334772939
+    },
+    {
+      "feature": "driver_teammate_qual_gap_3r",
+      "mean_abs_shap": 0.0021223958492278903
+    },
+    {
+      "feature": "delta_lap_2_historical",
+      "mean_abs_shap": 0.002113443601131444
+    },
+    {
+      "feature": "resultsDriverName_Oliver Bearman",
+      "mean_abs_shap": 0.0019382927909493458
+    },
+    {
+      "feature": "yearsActive",
+      "mean_abs_shap": 0.0017219094395637445
+    },
+    {
+      "feature": "points_leader_gap",
+      "mean_abs_shap": 0.0016196518898010225
+    },
+    {
+      "feature": "grandPrixName_Styrian Grand Prix",
+      "mean_abs_shap": 0.0015360127329826301
+    },
+    {
+      "feature": "practice_position_improvement_2P_3P",
+      "mean_abs_shap": 0.0014525049567222581
+    },
+    {
+      "feature": "grandPrixName_Qatar Grand Prix",
+      "mean_abs_shap": 0.0014225201666355125
+    },
+    {
+      "feature": "fp3PositionNumber",
+      "mean_abs_shap": 0.0013689529098570353
+    },
+    {
+      "feature": "SpeedI1_mph",
+      "mean_abs_shap": 0.001351856553554529
+    },
+    {
+      "feature": "delta_lap_10",
+      "mean_abs_shap": 0.00128092090189456
+    },
+    {
+      "feature": "constructor_practice_improvement_rate",
+      "mean_abs_shap": 0.0011933761835098244
+    },
+    {
+      "feature": "engineManufacturerId_ferrari",
+      "mean_abs_shap": 0.0011785565614700223
+    },
+    {
+      "feature": "practice_improvement_vs_field",
+      "mean_abs_shap": 0.0011208841919899005
+    },
+    {
+      "feature": "averagePracticePosition",
+      "mean_abs_shap": 0.0009646437168121347
+    },
+    {
+      "feature": "delta_lap_2",
+      "mean_abs_shap": 0.0009518356606364281
+    },
+    {
+      "feature": "theoretical_gap",
+      "mean_abs_shap": 0.0009146416187286288
+    },
+    {
+      "feature": "constructorTotalRaceEntries",
+      "mean_abs_shap": 0.0008643788054585466
+    },
+    {
+      "feature": "driver_soft_tendency",
+      "mean_abs_shap": 0.0008549859613180277
+    },
+    {
+      "feature": "constructorName_Aston Martin",
+      "mean_abs_shap": 0.0007746118068695062
+    },
+    {
+      "feature": "constructorTotalPodiumRaces",
+      "mean_abs_shap": 0.0007349520564079359
+    },
+    {
+      "feature": "street_experience",
+      "mean_abs_shap": 0.0006632808625698116
+    },
+    {
+      "feature": "turns",
+      "mean_abs_shap": 0.0006470994114875817
+    },
+    {
+      "feature": "practice_vs_best_at_track",
+      "mean_abs_shap": 0.00038145034313201486
+    },
+    {
+      "feature": "delta_lap_5_historical",
+      "mean_abs_shap": 0.0003056808948516876
+    },
+    {
+      "feature": "recent_form_3_races",
+      "mean_abs_shap": 0.00020676199197768863
+    },
+    {
+      "feature": "recent_dnf_rate_3_races",
+      "mean_abs_shap": 0.00019064326286315935
+    },
+    {
+      "feature": "air_density_index",
+      "mean_abs_shap": 0.0001776613712310793
     },
     {
       "feature": "driverTotalRaceLaps",
-      "mean_abs_shap": 8.682689666748012e-05
+      "mean_abs_shap": 2.170670032501487e-05
     },
     {
-      "feature": "SafetyCarStatus",
-      "mean_abs_shap": 1.3523483276367542e-05
-    },
-    {
-      "feature": "constructorTotalRaceWins",
-      "mean_abs_shap": 1.3523435592648347e-05
+      "feature": "front_row_conversion",
+      "mean_abs_shap": 1.9931411743163706e-05
     },
     {
       "feature": "constructorTotalRaceStarts",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "constructorTotalRaceWins",
       "mean_abs_shap": 0.0
     },
     {
@@ -1238,6 +1242,10 @@
       "mean_abs_shap": 0.0
     },
     {
+      "feature": "power_to_corner_ratio",
+      "mean_abs_shap": 0.0
+    },
+    {
       "feature": "constructor_win_rate_3y",
       "mean_abs_shap": 0.0
     },
@@ -1338,10 +1346,6 @@
       "mean_abs_shap": 0.0
     },
     {
-      "feature": "front_row_conversion",
-      "mean_abs_shap": 0.0
-    },
-    {
       "feature": "recent_wins_3_races",
       "mean_abs_shap": 0.0
     },
@@ -1367,6 +1371,10 @@
     },
     {
       "feature": "is_high_altitude",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "SafetyCarStatus",
       "mean_abs_shap": 0.0
     },
     {
@@ -1702,10 +1710,6 @@
       "mean_abs_shap": 0.0
     },
     {
-      "feature": "grandPrixName_German Grand Prix",
-      "mean_abs_shap": 0.0
-    },
-    {
       "feature": "grandPrixName_Italian Grand Prix",
       "mean_abs_shap": 0.0
     },
@@ -1774,10 +1778,6 @@
       "mean_abs_shap": 0.0
     },
     {
-      "feature": "engineManufacturerId_ferrari",
-      "mean_abs_shap": 0.0
-    },
-    {
       "feature": "engineManufacturerId_honda-rbpt",
       "mean_abs_shap": 0.0
     },
@@ -1809,83 +1809,83 @@
   "top_20": [
     {
       "feature": "race_pace_vs_median",
-      "mean_abs_shap": 1.8183693780180763
+      "mean_abs_shap": 1.7484663822170348
     },
     {
       "feature": "avg_final_position_per_track",
-      "mean_abs_shap": 0.6946363566661949
+      "mean_abs_shap": 0.7597190207056702
     },
     {
       "feature": "grid_x_avg_pit_time",
-      "mean_abs_shap": 0.49895377450643585
+      "mean_abs_shap": 0.4966532592007888
     },
     {
       "feature": "avg_final_position_per_track_constructor",
-      "mean_abs_shap": 0.4978918991329147
-    },
-    {
-      "feature": "podium_form_3_races",
-      "mean_abs_shap": 0.4287706833401693
+      "mean_abs_shap": 0.440977744616661
     },
     {
       "feature": "avgLapPace",
-      "mean_abs_shap": 0.33930079162996263
+      "mean_abs_shap": 0.332122060064785
+    },
+    {
+      "feature": "podium_form_3_races",
+      "mean_abs_shap": 0.3259141887336039
     },
     {
       "feature": "pit_stop_rate",
-      "mean_abs_shap": 0.32065380771809715
-    },
-    {
-      "feature": "last_final_position_per_track",
-      "mean_abs_shap": 0.29545753838447864
+      "mean_abs_shap": 0.2876227560626344
     },
     {
       "feature": "qualPos_x_avg_practicePos",
-      "mean_abs_shap": 0.2720425318671389
+      "mean_abs_shap": 0.2698611719518665
     },
     {
-      "feature": "delta_from_race_avg",
-      "mean_abs_shap": 0.23716280888388877
+      "feature": "last_final_position_per_track",
+      "mean_abs_shap": 0.2291257094690574
     },
     {
       "feature": "championship_position",
-      "mean_abs_shap": 0.21132416303027401
+      "mean_abs_shap": 0.2181429703770204
     },
     {
       "feature": "head_to_head_teammate_performance_delta",
-      "mean_abs_shap": 0.2059374499254163
+      "mean_abs_shap": 0.20429810437986176
+    },
+    {
+      "feature": "delta_from_race_avg",
+      "mean_abs_shap": 0.1948564576990668
     },
     {
       "feature": "championship_position_pressure_factor",
-      "mean_abs_shap": 0.14462606573216616
+      "mean_abs_shap": 0.16492376414947213
     },
     {
       "feature": "recent_form_5_races",
-      "mean_abs_shap": 0.14113555887918913
-    },
-    {
-      "feature": "track_race_pace_std",
-      "mean_abs_shap": 0.12564555076810072
+      "mean_abs_shap": 0.1589663431226509
     },
     {
       "feature": "qualifying_position_vs_constructor_best_at_track",
-      "mean_abs_shap": 0.12512186375018206
+      "mean_abs_shap": 0.13065757164165853
     },
     {
-      "feature": "practice_position_percentile_vs_constructor",
-      "mean_abs_shap": 0.1066344717032975
+      "feature": "track_race_pace_std",
+      "mean_abs_shap": 0.10768802522299818
     },
     {
-      "feature": "teammate_practice_delta_at_track",
-      "mean_abs_shap": 0.09836988334525383
-    },
-    {
-      "feature": "driver_avg_qual_pos_at_track",
-      "mean_abs_shap": 0.09620801653282246
+      "feature": "delta_lap_20",
+      "mean_abs_shap": 0.10708625814728434
     },
     {
       "feature": "pressure_x_recent_form",
-      "mean_abs_shap": 0.09413485045498224
+      "mean_abs_shap": 0.10134790706122297
+    },
+    {
+      "feature": "driver_avg_qual_pos_at_track",
+      "mean_abs_shap": 0.09315942328409291
+    },
+    {
+      "feature": "practice_position_vs_field_worst_at_track",
+      "mean_abs_shap": 0.08220561021286993
     }
   ]
 }
